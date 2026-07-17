@@ -1,0 +1,97 @@
+{
+  "dataset_partitions": {
+    "reference_regression": {
+      "purpose": "schema_and_edge_case_regression",
+      "target_size": "30-50",
+      "usable_for_development": true,
+      "case_ids": [
+        "case_001_flat_bread",
+        "case_002_nested_cookie",
+        "case_003_deep_nesting",
+        "case_004_two_percent_group",
+        "case_005_vitamins_minerals",
+        "case_006_organic_markers",
+        "case_007_explicit_percentages",
+        "case_008_allergen_cert",
+        "case_009_mixed_delimiter",
+        "case_010_bilingual_edge",
+        "case_011",
+        "case_012",
+        "case_013",
+        "case_014",
+        "case_015",
+        "case_016",
+        "case_017",
+        "case_018",
+        "case_019",
+        "case_020",
+        "case_021",
+        "case_022",
+        "case_023",
+        "case_024",
+        "case_025",
+        "case_026",
+        "case_027",
+        "case_028",
+        "case_029",
+        "case_030"
+      ]
+    },
+    "development": {
+      "purpose": "dictionary_rules_bridge_and_prompt_development",
+      "target_fraction": 0.5,
+      "case_ids": [
+        "case_004_two_percent_group",
+        "case_006_organic_markers",
+        "case_007_explicit_percentages",
+        "case_014",
+        "case_015",
+        "case_020",
+        "case_024",
+        "case_026",
+        "case_030"
+      ]
+    },
+    "validation": {
+      "purpose": "weights_thresholds_routing_and_calibration",
+      "target_fraction": 0.25,
+      "case_ids": [
+        "case_002_nested_cookie",
+        "case_008_allergen_cert",
+        "case_009_mixed_delimiter",
+        "case_011",
+        "case_012",
+        "case_013",
+        "case_018",
+        "case_019",
+        "case_022",
+        "case_027"
+      ]
+    },
+    "blind_test": {
+      "purpose": "final_B0_B3_and_A1_A4_reporting",
+      "target_fraction": 0.25,
+      "access_policy": "frozen_blind_until_final",
+      "case_ids": [
+        "case_001_flat_bread",
+        "case_003_deep_nesting",
+        "case_005_vitamins_minerals",
+        "case_010_bilingual_edge",
+        "case_016",
+        "case_017",
+        "case_021",
+        "case_023",
+        "case_025",
+        "case_028",
+        "case_029"
+      ]
+    }
+  },
+  "metadata": {
+    "frozen_at": "2026-07-17T23:26:34.140846+00:00",
+    "reference_case_count": 30,
+    "statistical_benchmark_status": "pending",
+    "note": "Reference regression cases are partitioned for parser development only. Statistical benchmark products will be added in Phase 4 without changing these case IDs."
+  },
+  "split_hash": "d4c210b90736e6281c79487cb4d9265097e0f5adb5c2701868eb48b3687a0615"
+}

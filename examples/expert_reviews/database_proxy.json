@@ -1,0 +1,13 @@
+{
+  "trace_id": "trace-proxy-001",
+  "reviewed_object": {
+    "canonical_concept": "oats",
+    "selected_record_id": "2345678",
+    "database": "fdc",
+    "data_type": "sr_legacy_food"
+  },
+  "decision": "approve_proxy",
+  "rationale": "SR Legacy rolled oats record is the best nutrient proxy for oat beverage base.",
+  "evidence_scope": "database_proxy",
+  "reviewer": "expert.proxy@nip-m.local"
+}

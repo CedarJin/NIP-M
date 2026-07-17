@@ -1,0 +1,195 @@
+version: "0.6.0"
+
+rules:
+  - id: form_water_liquid
+    match: {text_contains: [water, eau]}
+    state_profile: {form: liquid, role: solvent}
+  - id: form_milk_fluid
+    match: {text_contains: [milk], text_excludes: [powder, dry, nonfat dry]}
+    state_profile: {form: liquid}
+  - id: form_milk_powder
+    match: {text_contains: [milk powder, dry milk, nonfat dry milk]}
+    state_profile: {form: powder}
+  - id: form_oats_dry
+    match: {text_contains: [oat], text_excludes: [milk, beverage, drink]}
+    state_profile: {form: dry}
+  - id: form_oats_rolled
+    match: {text_contains: [rolled oat, old fashioned oat]}
+    state_profile: {form: dry, cut: rolled}
+  - id: form_oats_steel_cut
+    match: {text_contains: [steel cut oat]}
+    state_profile: {form: dry, cut: steel_cut}
+  - id: form_flour_powder
+    match: {text_contains: [flour]}
+    state_profile: {form: powder}
+  - id: form_starch_powder
+    match: {text_contains: [starch]}
+    state_profile: {form: powder}
+  - id: form_sugar_granulated
+    match: {text_contains: [sugar, sucrose, cane sugar]}
+    state_profile: {form: granulated}
+  - id: form_syrup_liquid
+    match: {text_contains: [syrup, corn syrup, rice syrup]}
+    state_profile: {form: liquid}
+  - id: form_honey_liquid
+    match: {text_contains: [honey]}
+    state_profile: {form: liquid}
+  - id: form_oil_liquid
+    match: {text_contains: [oil]}
+    state_profile: {form: liquid}
+  - id: form_butter_solid
+    match: {text_contains: [butter], text_excludes: [peanut butter]}
+    state_profile: {form: solid_fat}
+  - id: form_cocoa_powder
+    match: {text_contains: [cocoa, cacao]}
+    state_profile: {form: powder}
+  - id: form_chocolate_liquid
+    match: {text_contains: [chocolate liquor, chocolate mass]}
+    state_profile: {form: liquid_fat}
+  - id: form_egg_liquid
+    match: {text_contains: [egg, albumen, yolk], text_excludes: [powder]}
+    state_profile: {form: liquid}
+  - id: form_egg_powder
+    match: {text_contains: [egg powder, dried egg]}
+    state_profile: {form: powder}
+  - id: form_yeast_dry
+    match: {text_contains: [yeast], text_excludes: [extract]}
+    state_profile: {form: dry}
+  - id: form_salt_crystal
+    match: {text_contains: [salt, sodium chloride]}
+    state_profile: {form: crystal}
+  - id: form_rice_dry
+    match: {text_contains: [rice], text_excludes: [flour, syrup, milk]}
+    state_profile: {form: dry}
+  - id: form_corn_dry
+    match: {text_contains: [corn meal, corn flour, maize]}
+    state_profile: {form: dry}
+  - id: form_wheat_dry
+    match: {text_contains: [wheat], text_excludes: [flour, starch]}
+    state_profile: {form: dry}
+  - id: form_soy_dry
+    match: {text_contains: [soy, soya], text_excludes: [oil, sauce, milk]}
+    state_profile: {form: dry}
+  - id: form_soy_oil
+    match: {text_contains: [soybean oil, soya oil]}
+    state_profile: {form: liquid}
+  - id: form_canola_oil
+    match: {text_contains: [canola, rapeseed]}
+    state_profile: {form: liquid}
+  - id: form_olive_oil
+    match: {text_contains: [olive oil]}
+    state_profile: {form: liquid}
+  - id: form_palm_oil
+    match: {text_contains: [palm oil, palm kernel]}
+    state_profile: {form: liquid}
+  - id: form_sunflower_oil
+    match: {text_contains: [sunflower oil]}
+    state_profile: {form: liquid}
+  - id: form_coconut_oil
+    match: {text_contains: [coconut oil]}
+    state_profile: {form: liquid}
+  - id: form_peanut_butter
+    match: {text_contains: [peanut butter]}
+    state_profile: {form: paste}
+  - id: form_nut_whole
+    match: {text_contains: [almond, walnut, pecan, cashew, hazelnut]}
+    state_profile: {form: whole}
+  - id: form_seed_whole
+    match: {text_contains: [sesame, flax, chia, sunflower seed]}
+    state_profile: {form: whole}
+  - id: form_cheese_solid
+    match: {text_contains: [cheese], text_excludes: [powder, sauce]}
+    state_profile: {form: solid}
+  - id: form_yogurt_cultured
+    match: {text_contains: [yogurt, yoghurt]}
+    state_profile: {form: cultured_liquid}
+  - id: form_cream_fluid
+    match: {text_contains: [cream], text_excludes: [powder]}
+    state_profile: {form: liquid}
+  - id: form_juice_concentrate
+    match: {text_contains: [juice concentrate, concentrate]}
+    state_profile: {form: concentrate}
+  - id: form_juice_fluid
+    match: {text_contains: [juice], text_excludes: [concentrate]}
+    state_profile: {form: liquid}
+  - id: form_tomato_paste
+    match: {text_contains: [tomato paste]}
+    state_profile: {form: paste}
+  - id: form_vinegar_liquid
+    match: {text_contains: [vinegar]}
+    state_profile: {form: liquid}
+  - id: form_spice_dry
+    match: {text_contains: [pepper, paprika, cumin, oregano, basil, thyme, cinnamon]}
+    state_profile: {form: dry}
+  - id: form_garlic_dry
+    match: {text_contains: [garlic powder, garlic]}
+    state_profile: {form: dry}
+  - id: form_onion_dry
+    match: {text_contains: [onion powder, dehydrated onion]}
+    state_profile: {form: dry}
+  - id: form_vitamin_fortificant
+    match: {text_contains: [vitamin]}
+    state_profile: {form: fortificant, role: micronutrient}
+  - id: form_mineral_fortificant
+    match: {text_contains: [calcium carbonate, iron, zinc, magnesium, potassium chloride]}
+    state_profile: {form: fortificant, role: mineral}
+  - id: form_leavening_dry
+    match: {text_contains: [baking soda, baking powder, bicarbonate]}
+    state_profile: {form: dry, role: leavening}
+  - id: form_gum_hydrocolloid
+    match: {text_contains: [xanthan, guar gum, carrageenan, pectin, gum arabic]}
+    state_profile: {form: hydrocolloid}
+  - id: form_emulsifier
+    match: {text_contains: [lecithin, monoglyceride, diglyceride]}
+    state_profile: {form: additive}
+  - id: form_protein_isolate
+    match: {text_contains: [protein isolate, soy protein, whey protein]}
+    state_profile: {form: powder, role: protein}
+  - id: form_caffeine_additive
+    match: {text_contains: [caffeine, coffee]}
+    state_profile: {form: additive}
+  - id: form_tea_dry
+    match: {text_contains: [tea, matcha]}
+    state_profile: {form: dry}
+  - id: form_cocoa_butter_solid
+    match: {text_contains: [cocoa butter]}
+    state_profile: {form: solid_fat}
+  - id: form_maple_syrup
+    match: {text_contains: [maple syrup]}
+    state_profile: {form: liquid}
+  - id: form_molasses
+    match: {text_contains: [molasses]}
+    state_profile: {form: liquid}
+  - id: form_gelatin
+    match: {text_contains: [gelatin, gelatine]}
+    state_profile: {form: hydrocolloid}
+  - id: form_citric_acid
+    match: {text_contains: [citric acid]}
+    state_profile: {form: crystal, role: acidulant}
+  - id: form_sorbate_preservative
+    match: {text_contains: [sorbate, benzoate]}
+    state_profile: {form: additive, role: preservative}
+  - id: form_ascorbic_acid
+    match: {text_contains: [ascorbic acid, vitamin c]}
+    state_profile: {form: fortificant}
+  - id: form_lactose
+    match: {text_contains: [lactose]}
+    state_profile: {form: powder}
+  - id: form_whey_powder
+    match: {text_contains: [whey]}
+    state_profile: {form: powder}
+  - id: form_casein
+    match: {text_contains: [casein]}
+    state_profile: {form: powder}
+  - id: form_tapioca_starch
+    match: {text_contains: [tapioca]}
+    state_profile: {form: powder}
+  - id: form_potato_starch
+    match: {text_contains: [potato starch]}
+    state_profile: {form: powder}
+  - id: form_barley_malt
+    match: {text_contains: [malt, barley malt]}
+    state_profile: {form: powder}
+  - id: form_vanilla_extract
+    match: {text_contains: [vanilla extract, vanilla]}
+    state_profile: {form: extract}

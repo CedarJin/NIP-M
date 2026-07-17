@@ -1,0 +1,13 @@
+{
+  "trace_id": "trace-solver-001",
+  "reviewed_object": {
+    "case_id": "case_oat_milk_vitamin_d",
+    "max_combinations": 100,
+    "lazy_expansion": true,
+    "recommended_remapping": ["vitamin_d"]
+  },
+  "decision": "approve_solver_policy",
+  "rationale": "Fortificant constraints remain in T9; solver budget sufficient after lazy expansion.",
+  "evidence_scope": "solver_recipe",
+  "reviewer": "expert.solver@nip-m.local"
+}

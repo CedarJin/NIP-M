@@ -1,0 +1,216 @@
+{
+  "baselines": {
+    "baselines": {
+      "B0": {
+        "description": "Lexical name similarity only",
+        "features": [
+          "name"
+        ]
+      },
+      "B1": {
+        "description": "B0 plus taxonomy/category compatibility",
+        "features": [
+          "name",
+          "taxonomy"
+        ]
+      },
+      "B2": {
+        "description": "B1 plus local nutrient prior and state rules",
+        "features": [
+          "name",
+          "taxonomy",
+          "state",
+          "nutrient_prior"
+        ]
+      },
+      "B3": {
+        "description": "B2 plus solver feasibility feedback",
+        "features": [
+          "name",
+          "taxonomy",
+          "state",
+          "nutrient_prior",
+          "solver"
+        ],
+        "solver_policy": "policies/solver_feedback.yaml",
+        "status": "structure_frozen"
+      }
+    },
+    "calibration": {
+      "allowed_on": "validation",
+      "frozen_on": "blind_test"
+    },
+    "status": "structure_frozen",
+    "version": "0.6.0"
+  },
+  "calibrated_at": "2026-07-17T23:42:15.621954+00:00",
+  "calibrated_on": "validation",
+  "config_hash": "c4a60c4fd8fb667e05b834f38fc5b8e25818882d49c2b621ec47922a37e5e0f8",
+  "mapping_weights": {
+    "abstain_threshold": 0.44,
+    "calibration_source_threshold": 0.45,
+    "taxonomy_compatibility": {
+      "compatible": 0.7,
+      "exact": 1.0,
+      "incompatible": 0.0,
+      "related": 0.3
+    },
+    "validation_recall_at_20": 1.0,
+    "validation_t8_abstain_rate": 0.0,
+    "validation_top1_bridge_rate": 1.0,
+    "version": "0.6.0",
+    "weight_provenance": "validation_calibrated",
+    "weights": {
+      "name": 0.35,
+      "nutrient_prior": 0.1,
+      "record_quality": 0.1,
+      "state": 0.2,
+      "taxonomy": 0.25
+    }
+  },
+  "orchestration": {
+    "partitions": {
+      "blind_test_locked": true,
+      "calibration_allowed": "validation"
+    },
+    "routing": {
+      "abstain_to_expert_review": {
+        "enabled": true,
+        "recommended_tool": "record_expert_review",
+        "triggers": [
+          "SEARCH_NO_CANDIDATES",
+          "SOLVER_INFEASIBLE",
+          "SOLVER_BUDGET_EXHAUSTED",
+          "MAPPING_OSCILLATION_DETECTED",
+          "PROXY_SELECTION_ABSTAIN"
+        ]
+      }
+    },
+    "thresholds": {
+      "expert_review_rate_target": 0.4,
+      "mapper_confidence_min": 0.45,
+      "solver_slack_max": 0.6
+    },
+    "version": "0.6.0",
+    "weight_provenance": "manual_prior"
+  },
+  "policy_hashes": {
+    "baselines/b0_b2.yaml": "fca1f18c510523279180be1ec14ab1dc460cd85f5e63e9d29216c993a1ac506a",
+    "mapping_weights.yaml": "d386f0608b47995c9339fe1af88fd36af64e4dd27276a13557f6ddb232ee6a2a",
+    "orchestration.yaml": "f794977bb3c4c0903a1f7c8971b4d7865c52c1958fc7847a88d55bbe0406c63c",
+    "solver_feedback.yaml": "4aff59e1ebe90af479478cfc849af9d9cc1170ee85a25df91326c228645ab4fd"
+  },
+  "solver_feedback": {
+    "budget": {
+      "convergence_delta": 0.001,
+      "history_window": 3,
+      "max_combinations": 100,
+      "max_iterations": 3,
+      "max_nodes_remapped_per_iteration": 2
+    },
+    "lazy_expansion": {
+      "enabled": true,
+      "expand_on_status": [
+        "infeasible",
+        "high_slack"
+      ],
+      "w_solver": 0.35
+    },
+    "model_slack": {
+      "default_upper": 0.05,
+      "mass_balance_upper": 0.05
+    },
+    "profile": "B3",
+    "tolerance_budget": {
+      "default_limit": 1.0,
+      "high_slack_threshold": 0.6
+    },
+    "version": "0.6.0",
+    "weight_provenance": "manual_prior"
+  },
+  "split_hash": "d4c210b90736e6281c79487cb4d9265097e0f5adb5c2701868eb48b3687a0615",
+  "validation_metrics": {
+    "baselines": {
+      "b0_top1": 42,
+      "b1_top1": 42,
+      "b2_top1": 42,
+      "evaluated": 42
+    },
+    "case_ids": [
+      "case_002_nested_cookie",
+      "case_008_allergen_cert",
+      "case_009_mixed_delimiter",
+      "case_011",
+      "case_012",
+      "case_013",
+      "case_018",
+      "case_019",
+      "case_022",
+      "case_027"
+    ],
+    "mapper": {
+      "intents_evaluated": 42,
+      "recall_at_20": 42,
+      "t8_abstain": 0,
+      "t8_evaluated": 42,
+      "top1_bridge_match": 42,
+      "top3_bridge_match": 42
+    },
+    "notes": [],
+    "parser": {
+      "cases": 10,
+      "edge_f1_count": 3,
+      "edge_f1_total": 3.0,
+      "exact_tree_match": 9,
+      "node_count_match": 10,
+      "node_text_match": 9,
+      "span_f1_count": 0,
+      "span_f1_total": 0.0,
+      "tree_valid": 10
+    },
+    "partition": "validation",
+    "profiles": [
+      "B0",
+      "B1",
+      "B2",
+      "B3"
+    ],
+    "rates": {
+      "B3": {
+        "abstain_rate": 0.0,
+        "avg_combinations_tested": 0.8,
+        "expert_review_rate": 0.2,
+        "feasible_rate": 0.8
+      },
+      "baselines": {
+        "B0_top1": 1.0,
+        "B1_top1": 1.0,
+        "B2_top1": 1.0
+      },
+      "mapper": {
+        "recall_at_20": 1.0,
+        "t8_abstain_rate": 0.0,
+        "top1_bridge_rate": 1.0,
+        "top3_bridge_rate": 1.0
+      },
+      "parser": {
+        "exact_tree_match_rate": 0.9,
+        "mean_edge_f1": 1.0,
+        "mean_span_f1": null,
+        "node_count_match_rate": 1.0,
+        "node_text_match_rate": 0.9,
+        "tree_valid_rate": 1.0
+      }
+    },
+    "solver": {
+      "abstain": 0,
+      "attempted": 10,
+      "combinations_total": 8,
+      "expert_recommended": 2,
+      "feasible": 8,
+      "infeasible": 2
+    }
+  },
+  "version": "0.6.0",
+  "weight_provenance": "validation_calibrated"
+}

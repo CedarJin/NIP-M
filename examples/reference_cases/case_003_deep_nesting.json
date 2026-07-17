@@ -1,0 +1,19 @@
+{
+  "case_id": "case_003_deep_nesting",
+  "stratum": "nested_composite",
+  "raw_text": "INGREDIENTS: ENRICHED FLOUR (WHEAT FLOUR, NIACIN, REDUCED IRON), VEGETABLE OIL (CANOLA OIL, SUNFLOWER OIL).",
+  "declared_panel": [
+    {"value": 140, "unit": "kcal", "basis": "per_serving"}
+  ],
+  "serving_size": "1 oz (28g)",
+  "category": "cracker",
+  "expected_features": {
+    "node_count": 7,
+    "top_level_texts": ["ENRICHED FLOUR", "VEGETABLE OIL"],
+    "contains_parentheses": true,
+    "parent_child_edges": [
+      {"parent": "ENRICHED FLOUR", "children": ["WHEAT FLOUR", "NIACIN", "REDUCED IRON"]},
+      {"parent": "VEGETABLE OIL", "children": ["CANOLA OIL", "SUNFLOWER OIL"]}
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "trace_id": "trace-semantic-001",
+  "reviewed_object": {
+    "node_id": "ing_003",
+    "raw_text": "WHOLE WHEAT FLOUR",
+    "canonical_concept": "wheat_flour",
+    "food_form": "dry"
+  },
+  "decision": "map_to_wheat_flour",
+  "rationale": "Whole wheat flour maps to wheat_flour with dry food form; not a separate canonical concept.",
+  "evidence_scope": "semantic_mapping",
+  "reviewer": "expert.semantic@nip-m.local"
+}

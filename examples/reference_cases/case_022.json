@@ -1,0 +1,35 @@
+{
+  "case_id": "case_022",
+  "stratum": "nested_composite",
+  "raw_text": "INGREDIENTS: CHICKEN BROTH (WATER, CHICKEN), CARROTS, CELERY, ONION, SALT.",
+  "declared_panel": [
+    {
+      "value": 100,
+      "unit": "kcal",
+      "basis": "per_serving"
+    }
+  ],
+  "serving_size": "1 serving",
+  "category": "soup",
+  "expected_features": {
+    "node_count": 7,
+    "node_texts": [
+      "CHICKEN BROTH",
+      "WATER",
+      "CHICKEN",
+      "CARROTS",
+      "CELERY",
+      "ONION",
+      "SALT"
+    ],
+    "parent_child_edges": [
+      {
+        "parent": "CHICKEN BROTH",
+        "children": [
+          "WATER",
+          "CHICKEN"
+        ]
+      }
+    ]
+  }
+}

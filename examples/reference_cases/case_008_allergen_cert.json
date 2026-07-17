@@ -1,0 +1,16 @@
+{
+  "case_id": "case_008_allergen_cert",
+  "stratum": "allergen_certification",
+  "raw_text": "INGREDIENTS: WATER, SOY PROTEIN ISOLATE, SALT. CONTAINS: SOY.",
+  "declared_panel": [
+    {"value": 80, "unit": "kcal", "basis": "per_serving"}
+  ],
+  "serving_size": "1 cup (240mL)",
+  "category": "beverage",
+  "expected_features": {
+    "node_count": 3,
+    "node_texts": ["WATER", "SOY PROTEIN ISOLATE", "SALT"],
+    "allergen_declarations": ["SOY"],
+    "unresolved_items": ["CONTAINS: SOY"]
+  }
+}

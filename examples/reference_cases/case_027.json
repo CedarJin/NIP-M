@@ -1,0 +1,30 @@
+{
+  "case_id": "case_027",
+  "stratum": "low_amount_declaration",
+  "raw_text": "INGREDIENTS: SPINACH, WATER, SALT. CONTAINS 2% OR LESS OF: CITRIC ACID.",
+  "declared_panel": [
+    {
+      "value": 100,
+      "unit": "kcal",
+      "basis": "per_serving"
+    }
+  ],
+  "serving_size": "1 serving",
+  "category": "vegetable",
+  "expected_features": {
+    "node_count": 4,
+    "node_texts": [
+      "SPINACH",
+      "WATER",
+      "SALT",
+      "CITRIC ACID"
+    ],
+    "group_count": 1,
+    "group_kinds": [
+      "two_percent_or_less"
+    ],
+    "nodes_with_percentage": [
+      "CITRIC ACID"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+version: "0.6.0"
+status: structure_frozen
+
+baselines:
+  B0:
+    description: Lexical name similarity only
+    features: [name]
+  B1:
+    description: B0 plus taxonomy/category compatibility
+    features: [name, taxonomy]
+  B2:
+    description: B1 plus local nutrient prior and state rules
+    features: [name, taxonomy, state, nutrient_prior]
+  B3:
+    description: B2 plus solver feasibility feedback
+    features: [name, taxonomy, state, nutrient_prior, solver]
+    solver_policy: policies/solver_feedback.yaml
+    status: structure_frozen
+
+calibration:
+  allowed_on: validation
+  frozen_on: blind_test

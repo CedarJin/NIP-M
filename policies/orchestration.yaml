@@ -1,0 +1,22 @@
+version: "0.6.0"
+weight_provenance: manual_prior
+
+routing:
+  abstain_to_expert_review:
+    enabled: true
+    recommended_tool: record_expert_review
+    triggers:
+      - SEARCH_NO_CANDIDATES
+      - SOLVER_INFEASIBLE
+      - SOLVER_BUDGET_EXHAUSTED
+      - MAPPING_OSCILLATION_DETECTED
+      - PROXY_SELECTION_ABSTAIN
+
+thresholds:
+  mapper_confidence_min: 0.45
+  solver_slack_max: 0.60
+  expert_review_rate_target: 0.40
+
+partitions:
+  calibration_allowed: validation
+  blind_test_locked: true

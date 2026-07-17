@@ -1,0 +1,14 @@
+version: "0.6.0"
+
+candidate_source_priority:
+  tier_1_default_raw_ingredient:
+    - Foundation
+    - SR Legacy
+  tier_2_state_or_mixed_food:
+    - Survey_FNDDS
+  tier_3_exception_only:
+    - approved_branded_proxy
+
+default_allowed_data_types:
+  - Foundation
+  - SR Legacy

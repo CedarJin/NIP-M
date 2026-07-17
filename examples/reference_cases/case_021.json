@@ -1,0 +1,21 @@
+{
+  "case_id": "case_021",
+  "stratum": "flat_label",
+  "raw_text": "INGREDIENTS: FILTERED WATER, COFFEE.",
+  "declared_panel": [
+    {
+      "value": 100,
+      "unit": "kcal",
+      "basis": "per_serving"
+    }
+  ],
+  "serving_size": "1 serving",
+  "category": "beverage",
+  "expected_features": {
+    "node_count": 2,
+    "node_texts": [
+      "FILTERED WATER",
+      "COFFEE"
+    ]
+  }
+}

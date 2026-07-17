@@ -1,0 +1,22 @@
+{
+  "case_id": "case_001_flat_bread",
+  "stratum": "flat_label",
+  "raw_text": "INGREDIENTS: WATER, WHOLE WHEAT FLOUR, YEAST, SALT.",
+  "declared_panel": [
+    {"value": 120, "unit": "kcal", "basis": "per_serving"},
+    {"value": 4, "unit": "g", "basis": "per_serving"}
+  ],
+  "serving_size": "1 slice (38g)",
+  "category": "bread",
+  "expected_features": {
+    "node_count": 4,
+    "node_texts": ["WATER", "WHOLE WHEAT FLOUR", "YEAST", "SALT"],
+    "groups": [],
+    "spans": [
+      {"start": 13, "end": 18},
+      {"start": 20, "end": 37},
+      {"start": 39, "end": 43},
+      {"start": 45, "end": 49}
+    ]
+  }
+}

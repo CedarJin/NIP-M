@@ -1,0 +1,18 @@
+{
+  "case_id": "case_002_nested_cookie",
+  "stratum": "nested_composite",
+  "raw_text": "INGREDIENTS: WHEAT FLOUR, SUGAR, PALM OIL, CHOCOLATE CHIPS (SUGAR, CHOCOLATE LIQUOR, COCOA BUTTER), SALT.",
+  "declared_panel": [
+    {"value": 150, "unit": "kcal", "basis": "per_serving"}
+  ],
+  "serving_size": "2 cookies (26g)",
+  "category": "cookie",
+  "expected_features": {
+    "node_count": 8,
+    "top_level_texts": ["WHEAT FLOUR", "SUGAR", "PALM OIL", "CHOCOLATE CHIPS", "SALT"],
+    "contains_parentheses": true,
+    "parent_child_edges": [
+      {"parent": "CHOCOLATE CHIPS", "children": ["SUGAR", "CHOCOLATE LIQUOR", "COCOA BUTTER"]}
+    ]
+  }
+}

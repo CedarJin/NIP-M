@@ -1,0 +1,13 @@
+{
+  "trace_id": "trace-benchmark-001",
+  "reviewed_object": {
+    "asset_type": "reference_regression",
+    "case_id": "case_007_explicit_percentages",
+    "gold_tree_hash": "abc123def456",
+    "annotation_layer": "parser"
+  },
+  "decision": "promote_to_regression",
+  "rationale": "Adjudicated gold tree for percentage extraction regression; ready for benchmark asset queue.",
+  "evidence_scope": "benchmark_asset",
+  "reviewer": "expert.benchmark@nip-m.local"
+}

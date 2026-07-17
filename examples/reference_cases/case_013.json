@@ -1,0 +1,27 @@
+{
+  "case_id": "case_013",
+  "stratum": "organic_marker",
+  "raw_text": "INGREDIENTS: *ORGANIC OATS, *ORGANIC CANE SUGAR, SEA SALT.",
+  "declared_panel": [
+    {
+      "value": 100,
+      "unit": "kcal",
+      "basis": "per_serving"
+    }
+  ],
+  "serving_size": "1 serving",
+  "category": "cereal",
+  "expected_features": {
+    "node_count": 3,
+    "node_texts": [
+      "ORGANIC OATS",
+      "ORGANIC CANE SUGAR",
+      "SEA SALT"
+    ],
+    "organic_node_count": 2,
+    "organic_node_texts": [
+      "ORGANIC OATS",
+      "ORGANIC CANE SUGAR"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "case_id": "case_012",
+  "stratum": "mixed_delimiter",
+  "raw_text": "INGREDIENTS: MILK, CREAM, SUGAR; VANILLA EXTRACT.",
+  "declared_panel": [
+    {
+      "value": 100,
+      "unit": "kcal",
+      "basis": "per_serving"
+    }
+  ],
+  "serving_size": "1 serving",
+  "category": "dairy",
+  "expected_features": {
+    "node_count": 4,
+    "node_texts": [
+      "MILK",
+      "CREAM",
+      "SUGAR",
+      "VANILLA EXTRACT"
+    ]
+  }
+}

@@ -1,0 +1,4155 @@
+{
+  "version": "0.6.0",
+  "generated_at": "2026-07-17T23:31:38.990262+00:00",
+  "bridge_count": 200,
+  "unresolved_concepts": [
+    "palm_oil",
+    "iron",
+    "folic_acid",
+    "zinc",
+    "modified_food_starch",
+    "invert_sugar",
+    "dextrose",
+    "lactitol",
+    "xylitol",
+    "erythritol",
+    "xanthan_gum",
+    "carrageenan",
+    "monoglyceride",
+    "citric_acid",
+    "lactic_acid",
+    "malic_acid",
+    "bha",
+    "bht",
+    "tbhq",
+    "beta_carotene",
+    "biotin",
+    "copper",
+    "manganese",
+    "iodine"
+  ],
+  "bridges": {
+    "water": {
+      "concept_id": "water",
+      "database": "fdc",
+      "record_id": "167765",
+      "description": "Watermelon, raw",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "46459089854dc2616a716ecc60042504845564f0a42b602a1ec25eb0b96eb411",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "sodium_chloride": {
+      "concept_id": "sodium_chloride",
+      "database": "fdc",
+      "record_id": "321505",
+      "description": "Salt, table, iodized",
+      "data_type": "Foundation",
+      "snapshot_hash": "7f0fc5c2a1d1e65b0c301ce03a59a6bfeeb15bd59f9cf9010be05905b199fe6d",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "sucrose": {
+      "concept_id": "sucrose",
+      "database": "fdc",
+      "record_id": "334247",
+      "description": "Sugars, granulated",
+      "data_type": "Foundation",
+      "snapshot_hash": "6c9460795787ceb09716a639facbce3c22e5e53261239882803cc271aba024ba",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "wheat_flour": {
+      "concept_id": "wheat_flour",
+      "database": "fdc",
+      "record_id": "168944",
+      "description": "Wheat flour, whole-grain, soft wheat",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "49bb4741261537a0c7d26f00032639a0b23acee4766d50c4c07c0eb59c900a18",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "oats": {
+      "concept_id": "oats",
+      "database": "fdc",
+      "record_id": "2346396",
+      "description": "Oats, whole grain, rolled, old fashioned",
+      "data_type": "Foundation",
+      "snapshot_hash": "7e772f81d94131493a6bd08029123a944e2d502bacc0bb094cc3f5069b7e1199",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "canola_oil": {
+      "concept_id": "canola_oil",
+      "database": "fdc",
+      "record_id": "748239",
+      "description": "Canola oil",
+      "data_type": "Foundation",
+      "snapshot_hash": "038e65527a74cfaabb3fca6dcbbb760c3c2f7ab3c36b177f5f05d39d82a97642",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "fluid_milk": {
+      "concept_id": "fluid_milk",
+      "database": "fdc",
+      "record_id": "320055",
+      "description": "Milk, 2%",
+      "data_type": "Foundation",
+      "snapshot_hash": "086bda4177757fdf32ef3165f98209fb9d7202354ea633fc25b86e6c69659682",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "bakers_yeast": {
+      "concept_id": "bakers_yeast",
+      "database": "fdc",
+      "record_id": "175042",
+      "description": "Leavening agents, yeast, baker's, compressed",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "b8f2961841887ddcd31650ec353ea7adf5d482cebf632dfcd5c49c82121817ca",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "honey": {
+      "concept_id": "honey",
+      "database": "fdc",
+      "record_id": "2710816",
+      "description": "Melons, honeydew, raw",
+      "data_type": "Foundation",
+      "snapshot_hash": "c6b4cb137e074f9cad36e3f12512d119e0ed4fb0373a2a6b05ba1afef34e33c6",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "butter": {
+      "concept_id": "butter",
+      "database": "fdc",
+      "record_id": "790290",
+      "description": "Butter, stick, salted",
+      "data_type": "Foundation",
+      "snapshot_hash": "7a55f0f7a527ba89e1f71caa8dea1086c4a1f83b63e518c0439a85aec2b881c6",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "egg_whole": {
+      "concept_id": "egg_whole",
+      "database": "fdc",
+      "record_id": "323508",
+      "description": "Whole eggs",
+      "data_type": "Foundation",
+      "snapshot_hash": "8bf4e50ac162b77199f394abb4beb4cb13915df6996fe19eb72d5846dec05811",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "rice": {
+      "concept_id": "rice",
+      "database": "fdc",
+      "record_id": "2512381",
+      "description": "Rice, white, long grain, unenriched, raw",
+      "data_type": "Foundation",
+      "snapshot_hash": "44e3b8d5e8c8e59a7fb0e8439215ae971404af4b994e7322b2b3315d255f31ad",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "corn_syrup": {
+      "concept_id": "corn_syrup",
+      "database": "fdc",
+      "record_id": "171940",
+      "description": "Water, with corn syrup and/or sugar and low calorie sweetener, fruit flavored",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "10bdc09955e44542500eeb01dac2e3fc8a13209d85fef4925aeb9fef9a060480",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "cocoa_powder": {
+      "concept_id": "cocoa_powder",
+      "database": "fdc",
+      "record_id": "169593",
+      "description": "Cocoa, dry powder, unsweetened",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "85d6b453bd1d81f569d55e8be7d0fdb7453397dd9a6b5795671fa1c4df765164",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "peanut": {
+      "concept_id": "peanut",
+      "database": "fdc",
+      "record_id": "2515376",
+      "description": "Peanuts, raw",
+      "data_type": "Foundation",
+      "snapshot_hash": "ade369321fa869d7141cd0f6925e088672328396b0e2341eb180900a9b81f931",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "soy_sauce": {
+      "concept_id": "soy_sauce",
+      "database": "fdc",
+      "record_id": "174278",
+      "description": "Soy sauce made from soy (tamari)",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "222063c46d5f12b36aed0fbfac55a027e30a83c42c487126d592d499f6219c28",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "olive_oil": {
+      "concept_id": "olive_oil",
+      "database": "fdc",
+      "record_id": "748369",
+      "description": "Olive oil, extra virgin",
+      "data_type": "Foundation",
+      "snapshot_hash": "84de1b1e8599cca48556134eb0195a28f37a84d3377e6133f509704911a948b1",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "sunflower_oil": {
+      "concept_id": "sunflower_oil",
+      "database": "fdc",
+      "record_id": "1750349",
+      "description": "Oil, sunflower",
+      "data_type": "Foundation",
+      "snapshot_hash": "58336241b6aa714b26a067a4314fe891f406c851dfbce50d40af1ae706271abd",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "coconut_oil": {
+      "concept_id": "coconut_oil",
+      "database": "fdc",
+      "record_id": "330458",
+      "description": "Oil, coconut",
+      "data_type": "Foundation",
+      "snapshot_hash": "c5492275f0104c59a00c49a87840c23f57ab0e2a3f3e9bd77d7716b60de0ed4d",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "vegetable_oil": {
+      "concept_id": "vegetable_oil",
+      "database": "fdc",
+      "record_id": "171422",
+      "description": "Vegetable oil, palm kernel",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "6aace886f40e2996eb674fd4dea7ec6239ace1a6fca2e604e757560b8ca36c00",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "sodium_bicarbonate": {
+      "concept_id": "sodium_bicarbonate",
+      "database": "fdc",
+      "record_id": "2644376",
+      "description": "beans, navy, canned, sodium added",
+      "data_type": "Foundation",
+      "snapshot_hash": "bfe477823f76423742c307826df6544682a369b62fc0b8b1b83b33e69a6845a5",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "calcium_carbonate": {
+      "concept_id": "calcium_carbonate",
+      "database": "fdc",
+      "record_id": "171273",
+      "description": "Milk, dry, nonfat, calcium reduced",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "78892a1ab7be56a64785914aa711f235c128a99cec492f0c6b99452e892b8463",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "vitamin_d": {
+      "concept_id": "vitamin_d",
+      "database": "fdc",
+      "record_id": "170876",
+      "description": "Milk, dry, whole, with added vitamin D",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "ce52cc0d9e4153b499e46926892f3295b6c989f6159f12055fe2d4cff1cac842",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "vitamin_c": {
+      "concept_id": "vitamin_c",
+      "database": "fdc",
+      "record_id": "168186",
+      "description": "Pear nectar, canned, with added ascorbic acid",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "1aa91b41e8aa25b8116b21e1c4df1fa7d450db78b6bfbb1211103fdc539f1f98",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "niacin": {
+      "concept_id": "niacin",
+      "database": "fdc",
+      "record_id": "333341",
+      "description": "Niacin, Haddock, raw (AL,MI) - NFY060CQZ",
+      "data_type": "Foundation",
+      "snapshot_hash": "3282bbacf0cf2d544063fcf964dea7c70296fee7f1694aaec764c8b8e7438158",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "thiamin": {
+      "concept_id": "thiamin",
+      "database": "fdc",
+      "record_id": "333345",
+      "description": "Thiamin, Haddock, raw (AL,MI) - NFY060CR3",
+      "data_type": "Foundation",
+      "snapshot_hash": "67b88fbdb0838f4eb8a0f26a8475e322504db20339b648387f4e9b82f18d4d98",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "riboflavin": {
+      "concept_id": "riboflavin",
+      "database": "fdc",
+      "record_id": "333344",
+      "description": "Riboflavin, Haddock, raw (AL,MI) - NFY060CR2",
+      "data_type": "Foundation",
+      "snapshot_hash": "a7dfdb9a42f2c731cfaa072906f1d2dd2a4f99ade0a36930e6736308f68d50e4",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "potassium_chloride": {
+      "concept_id": "potassium_chloride",
+      "database": "fdc",
+      "record_id": "174302",
+      "description": "Soy protein isolate, potassium type",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "5ad12c25c1f7eae2925991b45be494c54fbf2fafc1f0101a6bb09ac2608ab5c7",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "magnesium": {
+      "concept_id": "magnesium",
+      "database": "fdc",
+      "record_id": "172448",
+      "description": "Tofu, firm, prepared with calcium sulfate and magnesium chloride (nigari)",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "1e61367a08fdfba05532053bc6ebbde1cda955e0e0ff5e4e4e092f83bd633386",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "tomato_paste": {
+      "concept_id": "tomato_paste",
+      "database": "fdc",
+      "record_id": "321360",
+      "description": "Tomatoes, grape, raw",
+      "data_type": "Foundation",
+      "snapshot_hash": "bb256abbfb3c089e537c37d124c3c1a1b7ad043c88916ebd17a9700876df6990",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "onion": {
+      "concept_id": "onion",
+      "database": "fdc",
+      "record_id": "170000",
+      "description": "Onions, raw",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "8df38d53d54bc3d94d9879302adbc1de7a8065017afe64ae1f81b2ccf7a9da22",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "garlic": {
+      "concept_id": "garlic",
+      "database": "fdc",
+      "record_id": "1104647",
+      "description": "Garlic, raw",
+      "data_type": "Foundation",
+      "snapshot_hash": "83ab8851662a4b64b001b092929031af23b840199184933cfcb01d0101f39a89",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "carrot": {
+      "concept_id": "carrot",
+      "database": "fdc",
+      "record_id": "2258587",
+      "description": "Carrots, baby, raw",
+      "data_type": "Foundation",
+      "snapshot_hash": "599ff1bb629c584d63c2128825ce6ca581027e4dc83ecbc1980e932649eb93a9",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "celery": {
+      "concept_id": "celery",
+      "database": "fdc",
+      "record_id": "2346405",
+      "description": "Celery, raw",
+      "data_type": "Foundation",
+      "snapshot_hash": "79e99dc1bc495a4ea18094331860b53d79e73e673606a96de1590dc8e88927d5",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "chicken": {
+      "concept_id": "chicken",
+      "database": "fdc",
+      "record_id": "331181",
+      "description": "Meaures & comp, raw, rep 3, Chicken, thigh, non-enhanced (AL1)",
+      "data_type": "Foundation",
+      "snapshot_hash": "5e7839fec1d75f135293e108b48ae7fb7ac18c2b7f217cf4254dfa7687f672eb",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "beef": {
+      "concept_id": "beef",
+      "database": "fdc",
+      "record_id": "320354",
+      "description": "Beef, eye of round roast, raw (ER37-R-5)",
+      "data_type": "Foundation",
+      "snapshot_hash": "b9d6a6af590bbe57219c5fa3833e44d4acfb28424218c963e95c1b23444431a6",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "pork": {
+      "concept_id": "pork",
+      "database": "fdc",
+      "record_id": "2514745",
+      "description": "Pork, ground, raw",
+      "data_type": "Foundation",
+      "snapshot_hash": "22f9fa22e520e424b9731687dd92f9cd072b0d992b1f539195bb254c1ba9c3d4",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "turkey": {
+      "concept_id": "turkey",
+      "database": "fdc",
+      "record_id": "2514747",
+      "description": "Turkey, ground, 93% lean/ 7% fat, raw",
+      "data_type": "Foundation",
+      "snapshot_hash": "bdba58276f1270748f63753ef7004ea44c179235da9ee25e1ddab150027c1581",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "salmon": {
+      "concept_id": "salmon",
+      "database": "fdc",
+      "record_id": "173689",
+      "description": "Fish, salmon, chum, raw",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "f47b688e1214cde2c50a316c90f254a498bbd6820a43bed57f2b1f2f2bdefa28",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "tuna": {
+      "concept_id": "tuna",
+      "database": "fdc",
+      "record_id": "173706",
+      "description": "Fish, tuna, fresh, bluefin, raw",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "c939c0536cefba7ada19d20e6673b75ed22b220dace1dde71d30f4085735cfaa",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "shrimp": {
+      "concept_id": "shrimp",
+      "database": "fdc",
+      "record_id": "175179",
+      "description": "Crustaceans, shrimp, raw",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "2df12aa0c127c539d1a4d95839b2302da9b75fefb033409f41dfb8290e924d13",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "tofu": {
+      "concept_id": "tofu",
+      "database": "fdc",
+      "record_id": "172461",
+      "description": "MORI-NU, Tofu, silken, firm",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "adcf2edf0780a8b354bc43f7f09430bd5f2265bb4b114be006dea60af9867caa",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "soy_protein_isolate": {
+      "concept_id": "soy_protein_isolate",
+      "database": "fdc",
+      "record_id": "174276",
+      "description": "Soy protein isolate",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "76ff25dfedba147aa3672180ae9646450e8ea55e46ae4675e3997479f2c60f4e",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "whey_protein": {
+      "concept_id": "whey_protein",
+      "database": "fdc",
+      "record_id": "173180",
+      "description": "Beverages, Protein powder whey based",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "c1d549f5370d5f9d967208ce0cd800b21f0102df88033bef4c890b7a31eb964d",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "casein": {
+      "concept_id": "casein",
+      "database": "fdc",
+      "record_id": "171262",
+      "description": "Cream substitute, liquid, with lauric acid oil and sodium caseinate",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "f5cc67105ff9f7ff450c6eb81ffd56b42daa8bec2e28b30cab574990a59e8961",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "lactose": {
+      "concept_id": "lactose",
+      "database": "fdc",
+      "record_id": "167703",
+      "description": "Cheese, cottage, lowfat, 1% milkfat, lactose reduced",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "b9eecb4de89d4cf6bd807c95d3760fdca6556ea08ee8cd865741acac90a28fa3",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "cream": {
+      "concept_id": "cream",
+      "database": "fdc",
+      "record_id": "2262072",
+      "description": "Peanut butter, creamy",
+      "data_type": "Foundation",
+      "snapshot_hash": "280ed8655d3175c38ebb2eb4b7e298d09d8dab06840cec9a6c679368dcb66314",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "cheese_cheddar": {
+      "concept_id": "cheese_cheddar",
+      "database": "fdc",
+      "record_id": "328191",
+      "description": "Cheddar cheese, sliced, store brand, FOOD LION (NC) - CY120IK",
+      "data_type": "Foundation",
+      "snapshot_hash": "9067cdca8ac772b7a55f162ea7e08e9257b3e6e54bbc1848bf8aad07dafa655e",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "yogurt": {
+      "concept_id": "yogurt",
+      "database": "fdc",
+      "record_id": "330137",
+      "description": "Yogurt, Greek, plain, nonfat",
+      "data_type": "Foundation",
+      "snapshot_hash": "c872bc2f784b9448e8d419ffa1e568cdca9b4839ff2ee7185b239f5d50da6107",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "nonfat_dry_milk": {
+      "concept_id": "nonfat_dry_milk",
+      "database": "fdc",
+      "record_id": "322559",
+      "description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+      "data_type": "Foundation",
+      "snapshot_hash": "739b52c51d817803113ff508963392227fa8352240d65d34de96b4ec1bda5473",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "apple": {
+      "concept_id": "apple",
+      "database": "fdc",
+      "record_id": "1105547",
+      "description": "Apples, honeycrisp, with skin, raw",
+      "data_type": "Foundation",
+      "snapshot_hash": "5a1921bfb48ddbcf7965ec9c7ae56c3aed92196237492f4ca2e634fb85c52478",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "banana": {
+      "concept_id": "banana",
+      "database": "fdc",
+      "record_id": "790774",
+      "description": "Bananas, overripe, raw",
+      "data_type": "Foundation",
+      "snapshot_hash": "2709c839cc67f58420265ab869f0cbb3ccb8d1d01cb9137d07244fbc2919abb5",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "orange": {
+      "concept_id": "orange",
+      "database": "fdc",
+      "record_id": "746771",
+      "description": "Oranges, raw, navels",
+      "data_type": "Foundation",
+      "snapshot_hash": "2a2fd374e6d48583d0458abb0ac4f60567b43b81daaa803981d769a438e4fc3d",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "lemon": {
+      "concept_id": "lemon",
+      "database": "fdc",
+      "record_id": "167749",
+      "description": "Lemon peel, raw",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "97208cd1a1d1d1f6a58ba98de46a9ce1694577d574c7ad63e3ffa948dd95ed6a",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "lime": {
+      "concept_id": "lime",
+      "database": "fdc",
+      "record_id": "168155",
+      "description": "Limes, raw",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "905492daa69d90d36694c45d4978541a8d4107fd3721e152f04a46b0678796e2",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "grape": {
+      "concept_id": "grape",
+      "database": "fdc",
+      "record_id": "2263890",
+      "description": "Grapes, red, seedless, raw",
+      "data_type": "Foundation",
+      "snapshot_hash": "c70d691757369f4f684a9692c61c203a4e5d575923758cd96cb670b01db9bd79",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "strawberry": {
+      "concept_id": "strawberry",
+      "database": "fdc",
+      "record_id": "327699",
+      "description": "Strawberries, raw",
+      "data_type": "Foundation",
+      "snapshot_hash": "c126bf84217acb2c849c6d7de1cbc97d71c6c0d5ee6cc34614f227b427468c25",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "blueberry": {
+      "concept_id": "blueberry",
+      "database": "fdc",
+      "record_id": "2263889",
+      "description": "Blueberries, raw",
+      "data_type": "Foundation",
+      "snapshot_hash": "8896eac960b1a900aa6ddeb83966a56b6d2bde66bffeb634f0f8b075018e9f95",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "raisin": {
+      "concept_id": "raisin",
+      "database": "fdc",
+      "record_id": "168166",
+      "description": "Raisins, seeded",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "d355c7433c25f09f8353585f4259c68508e1219c4f7a9683cd6b901ff0260c2f",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "date": {
+      "concept_id": "date",
+      "database": "fdc",
+      "record_id": "168191",
+      "description": "Dates, medjool",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "586627c91d3a9f5e528163c782adb545100a4d9f49f8cded4215e0b599183eb5",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "potato": {
+      "concept_id": "potato",
+      "database": "fdc",
+      "record_id": "2346402",
+      "description": "Potatoes, red, without skin, raw",
+      "data_type": "Foundation",
+      "snapshot_hash": "d5f2fcfc5868c7c5c27ba6765b70986757825b6742b24c732f0048bd7b50a694",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "sweet_potato": {
+      "concept_id": "sweet_potato",
+      "database": "fdc",
+      "record_id": "169303",
+      "description": "Sweet potato leaves, raw",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "aed5ca19b626376e260b1af356ee78b40bdbaead6d7dd984c4dabae67ef63114",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "spinach": {
+      "concept_id": "spinach",
+      "database": "fdc",
+      "record_id": "1750352",
+      "description": "Spinach, baby",
+      "data_type": "Foundation",
+      "snapshot_hash": "6172c40c044523c7f423da1c06308a4188cca0d9ca13b7df00396a6fded36754",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "broccoli": {
+      "concept_id": "broccoli",
+      "database": "fdc",
+      "record_id": "321900",
+      "description": "Broccoli, raw",
+      "data_type": "Foundation",
+      "snapshot_hash": "e3dd05be321bb88c0d6a589e705a9c6b8225b96550514395b63e956c1874721c",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "kale": {
+      "concept_id": "kale",
+      "database": "fdc",
+      "record_id": "323505",
+      "description": "Kale, raw",
+      "data_type": "Foundation",
+      "snapshot_hash": "dda9bec4d6b022a8b130d9e9ffd61ca6b520fbe3ea1e39a3115f7bc03b7090d4",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "lettuce": {
+      "concept_id": "lettuce",
+      "database": "fdc",
+      "record_id": "2346388",
+      "description": "Lettuce, iceberg, raw",
+      "data_type": "Foundation",
+      "snapshot_hash": "6b9d27237a3dced2087f8a8c098e01bd9a22884cef036212ae1c1e4da124332a",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "tomato": {
+      "concept_id": "tomato",
+      "database": "fdc",
+      "record_id": "321360",
+      "description": "Tomatoes, grape, raw",
+      "data_type": "Foundation",
+      "snapshot_hash": "bb256abbfb3c089e537c37d124c3c1a1b7ad043c88916ebd17a9700876df6990",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "cucumber": {
+      "concept_id": "cucumber",
+      "database": "fdc",
+      "record_id": "169225",
+      "description": "Cucumber, peeled, raw",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "ce66bb28af01c2116360d274f367b5b45aa05d627986f8e998114039c5e744be",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "pepper_bell": {
+      "concept_id": "pepper_bell",
+      "database": "fdc",
+      "record_id": "2258590",
+      "description": "Peppers, bell, red, raw",
+      "data_type": "Foundation",
+      "snapshot_hash": "dc15f710f91107fedf099c36fd3acceef8e48e6df456f9b8186b808fc501723d",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "corn": {
+      "concept_id": "corn",
+      "database": "fdc",
+      "record_id": "2710826",
+      "description": "Corn, sweet, yellow and white kernels,  fresh, raw",
+      "data_type": "Foundation",
+      "snapshot_hash": "64ab92a1658502e8dd4c89a1192cc8b1e385900b03b2bb9194b8ba220a8416d7",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "green_beans": {
+      "concept_id": "green_beans",
+      "database": "fdc",
+      "record_id": "2346644",
+      "description": "Green beans, raw",
+      "data_type": "Foundation",
+      "snapshot_hash": "7907843efd5bc276ff7227ea022d46f1d6bba292076ee57490c018bbd13ba48e",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "peas": {
+      "concept_id": "peas",
+      "database": "fdc",
+      "record_id": "170419",
+      "description": "Peas, green, raw",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "51869d350f15ff9eaadadc80da3fb8bcb3a1ae69a04e150ea19bc1acd28c15cf",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "lentils": {
+      "concept_id": "lentils",
+      "database": "fdc",
+      "record_id": "172420",
+      "description": "Lentils, raw",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "2dfab208d13c19f69c0ec2f67cdbc69ceb7118c70bcd715135e9f9fa00e12883",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "chickpeas": {
+      "concept_id": "chickpeas",
+      "database": "fdc",
+      "record_id": "173756",
+      "description": "Chickpeas (garbanzo beans, bengal gram), mature seeds, raw",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "0b29185733b4105c64a09d5250b461394e0642d5c4314daba2c066db8a773362",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "black_beans": {
+      "concept_id": "black_beans",
+      "database": "fdc",
+      "record_id": "168064",
+      "description": "Restaurant, Latino, Arroz con frijoles negros (rice and black beans)",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "5dd3b3e1e9716349ae1f607f6c9dd07036d5f0dc0af17964d7498caeae64490e",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "kidney_beans": {
+      "concept_id": "kidney_beans",
+      "database": "fdc",
+      "record_id": "169885",
+      "description": "Beans, liquid from stewed kidney beans",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "901adc01e56dc6d6cd98b0621236873784b4ba9b24dfa35957247e573f7ebd0f",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "almond": {
+      "concept_id": "almond",
+      "database": "fdc",
+      "record_id": "323127",
+      "description": "Almonds dry roasted salted",
+      "data_type": "Foundation",
+      "snapshot_hash": "68365db6ef264c92f8eb4fc8d85cc9a2be1c764c14cd67d1c80eb55f1c59064c",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "walnut": {
+      "concept_id": "walnut",
+      "database": "fdc",
+      "record_id": "2346394",
+      "description": "Nuts, walnuts, English, halves, raw",
+      "data_type": "Foundation",
+      "snapshot_hash": "75bbbd1e36196a14a86e70308e3524cb569f536942d83c53abb6206de7d825e0",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "pecan": {
+      "concept_id": "pecan",
+      "database": "fdc",
+      "record_id": "2346395",
+      "description": "Nuts, pecans, halves, raw",
+      "data_type": "Foundation",
+      "snapshot_hash": "70a186d4c69432813eec701ff44d279f1c569c735cbc7a158985c20981da2ee5",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "cashew": {
+      "concept_id": "cashew",
+      "database": "fdc",
+      "record_id": "2515400",
+      "description": "cashews, raw",
+      "data_type": "Foundation",
+      "snapshot_hash": "515276391b0e32143003307055fbb8d57ec38fbd18a91cddd64937396cf1c622",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "hazelnut": {
+      "concept_id": "hazelnut",
+      "database": "fdc",
+      "record_id": "2515432",
+      "description": "hazelnuts, raw",
+      "data_type": "Foundation",
+      "snapshot_hash": "71c82f7850890ed67939cf68a51f3f7b4781701a73af9cb1696517fe89fbe1bd",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "sunflower_seed": {
+      "concept_id": "sunflower_seed",
+      "database": "fdc",
+      "record_id": "325437",
+      "description": "Sunflower seeds dry roasted salted",
+      "data_type": "Foundation",
+      "snapshot_hash": "48fd6f6216210aba0b6a5a94336afd4c499cd1e1364fcc29848bf3f27dc00718",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "sesame_seed": {
+      "concept_id": "sesame_seed",
+      "database": "fdc",
+      "record_id": "170191",
+      "description": "Seeds, sesame butter, paste",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "4d3c5468a31d76f3a08b04ac00cc0bbc12ec6acafcaa40ec73ed48e83a3c8f69",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "flax_seed": {
+      "concept_id": "flax_seed",
+      "database": "fdc",
+      "record_id": "2262075",
+      "description": "Flaxseed, ground",
+      "data_type": "Foundation",
+      "snapshot_hash": "4fcfc3fe6fe1d022f220aed5ede49dbe7a4ae5c4e3ae1fd77e0a0857ce28359d",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "chia_seed": {
+      "concept_id": "chia_seed",
+      "database": "fdc",
+      "record_id": "2710819",
+      "description": "Chia seeds, dry, raw",
+      "data_type": "Foundation",
+      "snapshot_hash": "d7c0f243c8f4f73fec6dea4919e1f7aaa9c339ee6ca2308f983e894a6971ab6b",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "barley": {
+      "concept_id": "barley",
+      "database": "fdc",
+      "record_id": "170284",
+      "description": "Barley, pearled, raw",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "1786d619f49cb4eacf9859ff849bd88049fb413880ff3502ab7ecfd8527a134a",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "rye": {
+      "concept_id": "rye",
+      "database": "fdc",
+      "record_id": "168884",
+      "description": "Rye grain",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "44b8c6322efb4374e58e62b3d34c81aeab9dce9156b25ab5f2378783a58bbc01",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "quinoa": {
+      "concept_id": "quinoa",
+      "database": "fdc",
+      "record_id": "2512372",
+      "description": "Flour, quinoa",
+      "data_type": "Foundation",
+      "snapshot_hash": "91edf1cbbf2e19f857e3ad89f202ee4ad224a760593d8637e20de81f55a09853",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "millet": {
+      "concept_id": "millet",
+      "database": "fdc",
+      "record_id": "169702",
+      "description": "Millet, raw",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "cd7568025d884002656c4ed8598afad2fc1b7a65d756d054018ca9b5ae8151e1",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "sorghum": {
+      "concept_id": "sorghum",
+      "database": "fdc",
+      "record_id": "2710842",
+      "description": "Sorghum, whole grain, white, dry, raw",
+      "data_type": "Foundation",
+      "snapshot_hash": "dba59a2267ba922e67164bdb483bcede0d7b356e8dbb021d4b63457ecb8c6c67",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "amaranth": {
+      "concept_id": "amaranth",
+      "database": "fdc",
+      "record_id": "170683",
+      "description": "Amaranth grain, cooked",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "734860c807897cff66dbf5f202d0528c83253b4858465ae9578f69bab1474710",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "buckwheat": {
+      "concept_id": "buckwheat",
+      "database": "fdc",
+      "record_id": "170286",
+      "description": "Buckwheat",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "36607bcbce864291bca3994703c45027464764f24bd6ab2aff274fc6163aca9b",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "cornmeal": {
+      "concept_id": "cornmeal",
+      "database": "fdc",
+      "record_id": "168039",
+      "description": "Cornmeal, yellow (Navajo)",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "b5d42fe0e170dcd9db92c182bf5ee5e5ff941a1f2e1e2cc3f2d2a52fce216ad0",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "rice_flour": {
+      "concept_id": "rice_flour",
+      "database": "fdc",
+      "record_id": "168898",
+      "description": "Rice flour, brown",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "1fcbf73e6cc272bb25c21ff6a4101cccf3d934ca98f168a49d64f62eb398fc72",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "corn_flour": {
+      "concept_id": "corn_flour",
+      "database": "fdc",
+      "record_id": "170566",
+      "description": "Nuts, acorn flour, full fat",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "a3221098ab537d44a55304fdaf130193c551d43eb9c62277b90f1a02fdf97a06",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "oat_flour": {
+      "concept_id": "oat_flour",
+      "database": "fdc",
+      "record_id": "169741",
+      "description": "Oat flour, partially debranned",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "11acf3b18f2ca5b4d0964c638cca7f95a0613d92459d389ba1a516de64791597",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "potato_starch": {
+      "concept_id": "potato_starch",
+      "database": "fdc",
+      "record_id": "171861",
+      "description": "Rolls, gluten-free, white, made with brown rice flour, tapioca starch, and potato starch",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "4cca7ad31163a68d0903a94d07963ff3465fd3323abe7092eebd1d4f2eb14c04",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "tapioca_starch": {
+      "concept_id": "tapioca_starch",
+      "database": "fdc",
+      "record_id": "174101",
+      "description": "Bread, gluten-free, white, made with tapioca starch and brown rice flour",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "a1685a4270fc59ddfa08954ed88dec7dfddde43bf18cc74db6e5587aafe7fbb0",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "wheat_starch": {
+      "concept_id": "wheat_starch",
+      "database": "fdc",
+      "record_id": "335180",
+      "description": "Starch, Whole wheat bread, Store brand/other (AL,OK) - NFY1204R0",
+      "data_type": "Foundation",
+      "snapshot_hash": "77160cc1aab10ecdcdc9775c6ec759427174641d06b434e2d7f27013228f140f",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "brown_rice": {
+      "concept_id": "brown_rice",
+      "database": "fdc",
+      "record_id": "173155",
+      "description": "Snacks, brown rice chips",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "aff2162f0ec2b9e3159791712646cc4fedcff88b7dfd99aa17c94e8ccb418b0a",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "white_rice": {
+      "concept_id": "white_rice",
+      "database": "fdc",
+      "record_id": "2512381",
+      "description": "Rice, white, long grain, unenriched, raw",
+      "data_type": "Foundation",
+      "snapshot_hash": "44e3b8d5e8c8e59a7fb0e8439215ae971404af4b994e7322b2b3315d255f31ad",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "pasta": {
+      "concept_id": "pasta",
+      "database": "fdc",
+      "record_id": "331993",
+      "description": "Sauce, pasta, RAGU Old World, bottled spaghetti sauce (NY1) - CY0907F",
+      "data_type": "Foundation",
+      "snapshot_hash": "235c872d7041e8f9d4832a9b85a6bc69046393ccaad13ae000f5427a04de0cdf",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "bread": {
+      "concept_id": "bread",
+      "database": "fdc",
+      "record_id": "167532",
+      "description": "Bread, white wheat",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "4831649d3915a3938307dbc1ad9fe1bd88740c9cf48c9caeb58d6bb23c8af03d",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "vinegar": {
+      "concept_id": "vinegar",
+      "database": "fdc",
+      "record_id": "172237",
+      "description": "Vinegar, distilled",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "eab248e2b82e45f8959c1488e4d5515bfbe3bd7421469283c4a147cf4a8c04f7",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "mustard": {
+      "concept_id": "mustard",
+      "database": "fdc",
+      "record_id": "326698",
+      "description": "Mustard, prepared, yellow",
+      "data_type": "Foundation",
+      "snapshot_hash": "5c19179ae259e4690b50487b607fa022b2914cb893342070f4bd806b20f24088",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "ketchup": {
+      "concept_id": "ketchup",
+      "database": "fdc",
+      "record_id": "747451",
+      "description": "Ketchup",
+      "data_type": "Foundation",
+      "snapshot_hash": "65975ec4afc6ec40b6d01a5e3e379aa84fd24972a4f2a15df7913e77c76e82b0",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "mayonnaise": {
+      "concept_id": "mayonnaise",
+      "database": "fdc",
+      "record_id": "167695",
+      "description": "Mayonnaise, made with tofu",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "474dccdd2e7e94831cb9e7ccf97db10c54e142cbc5f995a09031f75030c94527",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "soybean": {
+      "concept_id": "soybean",
+      "database": "fdc",
+      "record_id": "169282",
+      "description": "Soybeans, green, raw",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "71c4002492ea4046ec982b76f04d8584f0b47face6413189d55e852abd91e88a",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "soy_milk": {
+      "concept_id": "soy_milk",
+      "database": "fdc",
+      "record_id": "1750337",
+      "description": "Soy milk, unsweetened, plain, shelf stable",
+      "data_type": "Foundation",
+      "snapshot_hash": "90eb7b535dccb2ed725523f9d9f1a839ce728d2ede3ae6f36175fddfbea7ab8a",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "almond_milk": {
+      "concept_id": "almond_milk",
+      "database": "fdc",
+      "record_id": "1750338",
+      "description": "Almond milk, unsweetened, plain, shelf stable",
+      "data_type": "Foundation",
+      "snapshot_hash": "5c2d4c628fdfbd759cfd1321786b4ad74d828603a2b4ba18d88232bdb2d8fba4",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "oat_milk": {
+      "concept_id": "oat_milk",
+      "database": "fdc",
+      "record_id": "2257104",
+      "description": "oat milk, refrigerated, unsweetened",
+      "data_type": "Foundation",
+      "snapshot_hash": "5358199a6535fab7e579caaffc4b367efd82d6c21c471194a972e9bcf79d917a",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "coconut_milk": {
+      "concept_id": "coconut_milk",
+      "database": "fdc",
+      "record_id": "170172",
+      "description": "Nuts, coconut milk, raw (liquid expressed from grated meat and water)",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "020b4a9b8c877fba36f1b522e828a7f3ffceeb6680475a734f70cc4e9622d8dd",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "maple_syrup": {
+      "concept_id": "maple_syrup",
+      "database": "fdc",
+      "record_id": "169661",
+      "description": "Syrups, maple",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "d6244ba81b87fbe75211967f2e24c57bb615a8e2467c3672d3cf3f530b3b6f56",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "molasses": {
+      "concept_id": "molasses",
+      "database": "fdc",
+      "record_id": "168820",
+      "description": "Molasses",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "abecbc7f65bb324ab26be2e9b750592ac9b1460bc68bff87ad048c7ef3dab326",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "agave": {
+      "concept_id": "agave",
+      "database": "fdc",
+      "record_id": "170277",
+      "description": "Sweetener, syrup, agave",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "3a86dfa42e81a72269ead7dd3a26149ae7de4ad1e3582bbe0a8a8f30295aad8c",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "stevia": {
+      "concept_id": "stevia",
+      "database": "fdc",
+      "record_id": "170679",
+      "description": "Sweetener, herbal extract powder from Stevia leaf",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "29c401685eb0f3e2f6ef62d554fbb51a8e362f840140dc71a3d904af56692fa4",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "aspartame": {
+      "concept_id": "aspartame",
+      "database": "fdc",
+      "record_id": "169597",
+      "description": "Gelatin desserts, dry mix, reduced calorie, with aspartame",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "5dedfa5cc8907a84a95ddde1240183e03be2ae5f94b7cff9178802d34520ca75",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "sucralose": {
+      "concept_id": "sucralose",
+      "database": "fdc",
+      "record_id": "168210",
+      "description": "Guava nectar, with sucralose, canned",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "39c23673fcc8caa045f1d86ce9a5555a6072761cc300e7ada3bd844c45343cf7",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "high_fructose_corn_syrup": {
+      "concept_id": "high_fructose_corn_syrup",
+      "database": "fdc",
+      "record_id": "174821",
+      "description": "Beverages, Energy Drink with carbonated water and high fructose corn syrup",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "6ff80f1a1d1e2f29363d5214336aaaba99dad82d639835b604e21ef468f859fb",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "fructose": {
+      "concept_id": "fructose",
+      "database": "fdc",
+      "record_id": "169659",
+      "description": "Syrups, corn, high-fructose",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "97118ba71c72ecb25bfc0a4f866bb9cde1ba0a8934439ea5e35d659290be7dc7",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "cocoa_butter": {
+      "concept_id": "cocoa_butter",
+      "database": "fdc",
+      "record_id": "171421",
+      "description": "Oil, cocoa butter",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "5b0745a8df53aa098514e40051681b837952fd11145c4ad2168b49bb09b9262e",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "chocolate_liquor": {
+      "concept_id": "chocolate_liquor",
+      "database": "fdc",
+      "record_id": "168809",
+      "description": "Ice creams, chocolate",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "a329db592aaf9aee47a22feb356d5b86e225284ad9d4a85f3924a318abeae6cc",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "vanilla_extract": {
+      "concept_id": "vanilla_extract",
+      "database": "fdc",
+      "record_id": "173471",
+      "description": "Vanilla extract",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "43ae474a9a4ea782e0bd6ae96ded536a98f292a4a906c42d6db825a013abe664",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "cinnamon": {
+      "concept_id": "cinnamon",
+      "database": "fdc",
+      "record_id": "171320",
+      "description": "Spices, cinnamon, ground",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "1c114dbde5f7a1406554a9b2e2ac801ce33ac0e98c30c1e16b49dc87c0df3319",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "black_pepper": {
+      "concept_id": "black_pepper",
+      "database": "fdc",
+      "record_id": "170931",
+      "description": "Spices, pepper, black",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "3353c23b70e03d446e562dcb4df93dd4e565daa870ea945b212c922b5d11d178",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "paprika": {
+      "concept_id": "paprika",
+      "database": "fdc",
+      "record_id": "171329",
+      "description": "Spices, paprika",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "8cdd8977a158e0e87a1c03b835428ce4eae4c9e63922d2006a55bc78719030b7",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "cumin": {
+      "concept_id": "cumin",
+      "database": "fdc",
+      "record_id": "170923",
+      "description": "Spices, cumin seed",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "0fb8636f985170985975799a9515edbb810d9e7fb485680e7fd75d5c469e0fad",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "oregano": {
+      "concept_id": "oregano",
+      "database": "fdc",
+      "record_id": "171328",
+      "description": "Spices, oregano, dried",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "ca909c5d83bd93d58ee63979d1440252f0df270fdb9c4cc6c3cbc548495a4076",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "basil": {
+      "concept_id": "basil",
+      "database": "fdc",
+      "record_id": "172232",
+      "description": "Basil, fresh",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "0b03377db7354f8508f57f9227bf7a293fcfce091a7e4ec2af34f020be790566",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "thyme": {
+      "concept_id": "thyme",
+      "database": "fdc",
+      "record_id": "170938",
+      "description": "Spices, thyme, dried",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "98d5dc16b93fdde4b4438ba68874df09a051d7f2e583f56574a9740806853cc5",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "ginger": {
+      "concept_id": "ginger",
+      "database": "fdc",
+      "record_id": "169231",
+      "description": "Ginger root, raw",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "be3e8e78cee918ae1bcb9dcfce57786647cf5dbe483e48a91fb98bc323b8a1e2",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "turmeric": {
+      "concept_id": "turmeric",
+      "database": "fdc",
+      "record_id": "172231",
+      "description": "Spices, turmeric, ground",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "f79a7c23b6dc4024a307fbe7ead4eba362e52fd17bb4ece1786b88e543c4e5d8",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "nutmeg": {
+      "concept_id": "nutmeg",
+      "database": "fdc",
+      "record_id": "171326",
+      "description": "Spices, nutmeg, ground",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "1b544fc194481d5b5a6ed9889745d9556dd37d12da4b7ad85c69f41cc7ae3703",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "clove": {
+      "concept_id": "clove",
+      "database": "fdc",
+      "record_id": "171321",
+      "description": "Spices, cloves, ground",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "a6f3b0a68e8ecedc5d1210e7d9da631232e109f339cc930363fec0d2b07a02a1",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "cayenne": {
+      "concept_id": "cayenne",
+      "database": "fdc",
+      "record_id": "170932",
+      "description": "Spices, pepper, red or cayenne",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "2f1d52927635aebc5d96e462592771b81b28c68f53732510de902d89310f908c",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "chili_powder": {
+      "concept_id": "chili_powder",
+      "database": "fdc",
+      "record_id": "171319",
+      "description": "Spices, chili powder",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "c31c2e2b89babc34fb1be475a32d4f9f14cda6cc1189b55d1d40c32a4d048584",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "garlic_powder": {
+      "concept_id": "garlic_powder",
+      "database": "fdc",
+      "record_id": "171325",
+      "description": "Spices, garlic powder",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "eeecc42f02e5749e424a2a93e06d3a5898d1b3bde2a71b6579850e8db92a7785",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "onion_powder": {
+      "concept_id": "onion_powder",
+      "database": "fdc",
+      "record_id": "171327",
+      "description": "Spices, onion powder",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "4621f2bed09da7fff68cada6c0e7fd48e4d76fd8a60eaa0e6b6e8447c027a751",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "guar_gum": {
+      "concept_id": "guar_gum",
+      "database": "fdc",
+      "record_id": "169045",
+      "description": "Gums, seed gums (includes locust bean, guar)",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "c7a493293afdc62170615d1877890cf9990f8e592f5720bfacfd99ce0b18e3ef",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "pectin": {
+      "concept_id": "pectin",
+      "database": "fdc",
+      "record_id": "167682",
+      "description": "Pectin, liquid",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "5dd13635b9ce5621a63c7a7c9c8a0d2f835654170590b938c504395ae13f3c9b",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "lecithin": {
+      "concept_id": "lecithin",
+      "database": "fdc",
+      "record_id": "171426",
+      "description": "Oil, soybean lecithin",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "cd04b33b8b05a31b006d7432217336617cd4d70a22f3828968741273685182da",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "sodium_benzoate": {
+      "concept_id": "sodium_benzoate",
+      "database": "fdc",
+      "record_id": "2644376",
+      "description": "beans, navy, canned, sodium added",
+      "data_type": "Foundation",
+      "snapshot_hash": "bfe477823f76423742c307826df6544682a369b62fc0b8b1b83b33e69a6845a5",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "potassium_sorbate": {
+      "concept_id": "potassium_sorbate",
+      "database": "fdc",
+      "record_id": "174302",
+      "description": "Soy protein isolate, potassium type",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "5ad12c25c1f7eae2925991b45be494c54fbf2fafc1f0101a6bb09ac2608ab5c7",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "gelatin": {
+      "concept_id": "gelatin",
+      "database": "fdc",
+      "record_id": "168775",
+      "description": "Gelatin desserts, dry mix",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "c276eb8361a1d12231f2b3565ff1d984b0c2a16b1f47f7c57dc643951af0d9a7",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "agar": {
+      "concept_id": "agar",
+      "database": "fdc",
+      "record_id": "169280",
+      "description": "Seaweed, agar, raw",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "18b186bfd93e9dfa8b4b4748ef103a124a948ec67f3194bf8227784554f30bbe",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "baking_powder": {
+      "concept_id": "baking_powder",
+      "database": "fdc",
+      "record_id": "172805",
+      "description": "Leavening agents, baking powder, low-sodium",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "7314e28a53113d6ae1e2a22131449280bca82df06654f74f444f544efffcb07c",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "cream_of_tartar": {
+      "concept_id": "cream_of_tartar",
+      "database": "fdc",
+      "record_id": "175041",
+      "description": "Leavening agents, cream of tartar",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "2691be46c1b4d88fa8224738c78786372771c49cae51e3c0392b688e90284016",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "corn_starch": {
+      "concept_id": "corn_starch",
+      "database": "fdc",
+      "record_id": "169698",
+      "description": "Cornstarch",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "dfd888b673f8d59807ec749f6f9cda723f106c6b9a5c4f9fd05458550e1ce7e5",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "arrowroot": {
+      "concept_id": "arrowroot",
+      "database": "fdc",
+      "record_id": "168490",
+      "description": "Arrowroot, raw",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "63cce2d5a040d9244091221e0ce37162cb81dd36c31784ee0a27fe40ef4e9b56",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "coffee": {
+      "concept_id": "coffee",
+      "database": "fdc",
+      "record_id": "171881",
+      "description": "Beverages, coffee, brewed, breakfast blend",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "b5b1fea5d25df411536ae579289e8121aff0b0ac0d0023cbf05ee1d11583392a",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "tea": {
+      "concept_id": "tea",
+      "database": "fdc",
+      "record_id": "2646289",
+      "description": "beef, flank steak",
+      "data_type": "Foundation",
+      "snapshot_hash": "0a3ee84136c0e7e53913e9e3d0c2f5231eadc4073c0a2f2b28845c34733d3016",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "caffeine": {
+      "concept_id": "caffeine",
+      "database": "fdc",
+      "record_id": "171875",
+      "description": "Beverages, carbonated, limeade, high caffeine",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "1d8f74f3d3f751c7a89ddb7abbf23f11eef9f39fe609bce810b9ab6c1e00ec3a",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "caramel_color": {
+      "concept_id": "caramel_color",
+      "database": "fdc",
+      "record_id": "167974",
+      "description": "Candies, caramels",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "319d50235232af37c636c325d932111648764d18ab9160da52e6016b4a6a995c",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "annatto": {
+      "concept_id": "annatto",
+      "database": "fdc",
+      "record_id": "172242",
+      "description": "Seasoning mix, dry, sazon, coriander & annatto",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "21e177a21613135f633eba41fc2d66b3b80504d70b5ae888ff0a935a6c5338d4",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "turmeric_color": {
+      "concept_id": "turmeric_color",
+      "database": "fdc",
+      "record_id": "172231",
+      "description": "Spices, turmeric, ground",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "f79a7c23b6dc4024a307fbe7ead4eba362e52fd17bb4ece1786b88e543c4e5d8",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "beet_juice_color": {
+      "concept_id": "beet_juice_color",
+      "database": "fdc",
+      "record_id": "2685576",
+      "description": "Beets, raw",
+      "data_type": "Foundation",
+      "snapshot_hash": "079c18ea5b2cdd5f6119598ab03c82db2f74d775c92e6a034b91677474bd45c0",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "vitamin_a": {
+      "concept_id": "vitamin_a",
+      "database": "fdc",
+      "record_id": "321617",
+      "description": "Vitamin C, Broccoli, raw (IN1,NY1) - NFY0904J9",
+      "data_type": "Foundation",
+      "snapshot_hash": "9e19c5ff89cf5ed673ac1cfb91a6a97ac407a109d9ac949fe4d2234e48765ca9",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "vitamin_e": {
+      "concept_id": "vitamin_e",
+      "database": "fdc",
+      "record_id": "322892",
+      "description": "Milk, whole, 3.25% milkfat, with added vitamin D",
+      "data_type": "Foundation",
+      "snapshot_hash": "035129c921756362e2461155f72c6712ddfcf7895292f5fcbd2a957005e2d456",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "vitamin_b1": {
+      "concept_id": "vitamin_b1",
+      "database": "fdc",
+      "record_id": "326926",
+      "description": "Kiwi, Region 4, n/a, Yes, Thiamin  - NFY0100UB",
+      "data_type": "Foundation",
+      "snapshot_hash": "51c0248cbdb5965d7690476c818b1d484b8554dfe6bc0fed6c818a7bc72c1f12",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "vitamin_b2": {
+      "concept_id": "vitamin_b2",
+      "database": "fdc",
+      "record_id": "326927",
+      "description": "Kiwi, Region 4, n/a, Yes, Riboflavin  - NFY0100UC",
+      "data_type": "Foundation",
+      "snapshot_hash": "cbcd8a6feffde2fe703dabd58793fd36505ada05ca438c0bec6375d9deaea68c",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "vitamin_b6": {
+      "concept_id": "vitamin_b6",
+      "database": "fdc",
+      "record_id": "321669",
+      "description": "Broccoli, Region 1, n/a, Yes, Vitamin B6 - NFY010483",
+      "data_type": "Foundation",
+      "snapshot_hash": "ed0e5248c7d8946026410827bf1fa24ecfdd68e968f3d5abf0ec126c3af313e7",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "vitamin_b12": {
+      "concept_id": "vitamin_b12",
+      "database": "fdc",
+      "record_id": "326013",
+      "description": "Vitamin B12, Cheese, swiss, slices (CO, CT) - 18c-16-05-B12",
+      "data_type": "Foundation",
+      "snapshot_hash": "72488c6f76cebf5390e1478a06bd0e4642096ef116b405801f34d1b769bf2f9d",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "pantothenic_acid": {
+      "concept_id": "pantothenic_acid",
+      "database": "fdc",
+      "record_id": "326929",
+      "description": "Kiwi, Region 4, n/a, Yes, Pantothenic Acid  - NFY0",
+      "data_type": "Foundation",
+      "snapshot_hash": "5272aff5fb3bc83cba88d3806ce851b5db0b1bd6d5141e2bcf50720c443986f1",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "choline": {
+      "concept_id": "choline",
+      "database": "fdc",
+      "record_id": "330485",
+      "description": "Choline, Ground turkey, 93% lean, 7% fat, raw (National) ",
+      "data_type": "Foundation",
+      "snapshot_hash": "777b1c1c6928b33fdef51c2329a84030e59d29eef4b5e8a1e46e617627ccc4ce",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "selenium": {
+      "concept_id": "selenium",
+      "database": "fdc",
+      "record_id": "333285",
+      "description": "Selenium, Haddock, raw (CT) - NFY060CMI",
+      "data_type": "Foundation",
+      "snapshot_hash": "6704d1944557cd0432ae1461f39da29a8520853a48f7060ab3f59e766be53877",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "phosphorus": {
+      "concept_id": "phosphorus",
+      "database": "fdc",
+      "record_id": "169692",
+      "description": "Gelatin desserts, dry mix, reduced calorie, with aspartame, added phosphorus, potassium, sodium, vitamin C",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "ed741266dc020f8f8e9621b8495e2b0cc7a8c716b6fc8ee161716995b8481171",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "chloride": {
+      "concept_id": "chloride",
+      "database": "fdc",
+      "record_id": "172448",
+      "description": "Tofu, firm, prepared with calcium sulfate and magnesium chloride (nigari)",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "1e61367a08fdfba05532053bc6ebbde1cda955e0e0ff5e4e4e092f83bd633386",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "apple_juice_concentrate": {
+      "concept_id": "apple_juice_concentrate",
+      "database": "fdc",
+      "record_id": "1105430",
+      "description": "Apples, red delicious, with skin, raw",
+      "data_type": "Foundation",
+      "snapshot_hash": "860416ff34cb71e46718fb45dc74f9558580f49f26f0f7755ea918cb43be92fb",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "orange_juice_concentrate": {
+      "concept_id": "orange_juice_concentrate",
+      "database": "fdc",
+      "record_id": "2003591",
+      "description": "Orange juice, no pulp, not fortified, from concentrate, refrigerated",
+      "data_type": "Foundation",
+      "snapshot_hash": "b583e981a545a85fed44e1ca70565f680f243597210e967c9fa387273f9a9615",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "grape_juice": {
+      "concept_id": "grape_juice",
+      "database": "fdc",
+      "record_id": "173213",
+      "description": "Beverages, grape juice drink, canned",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "fe46e5e1d173fe068adb7d23e7c7dfe158a530b03e3df096d1876947d2c5e2d6",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "apple_juice": {
+      "concept_id": "apple_juice",
+      "database": "fdc",
+      "record_id": "167792",
+      "description": "Orange Pineapple Juice Blend",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "512db49108f418e4783553863973275b60bf59f13a8c9182f9e519407b88a734",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "orange_juice": {
+      "concept_id": "orange_juice",
+      "database": "fdc",
+      "record_id": "169044",
+      "description": "Beverages, Orange juice drink",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "28471bf167185cb7ea55cd338a4ac732d53899d463f2b65f242cd82d4cafe186",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "coconut_extract": {
+      "concept_id": "coconut_extract",
+      "database": "fdc",
+      "record_id": "330458",
+      "description": "Oil, coconut",
+      "data_type": "Foundation",
+      "snapshot_hash": "c5492275f0104c59a00c49a87840c23f57ab0e2a3f3e9bd77d7716b60de0ed4d",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "vanilla": {
+      "concept_id": "vanilla",
+      "database": "fdc",
+      "record_id": "167575",
+      "description": "Ice creams, vanilla",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "fb8b32138b4a9a9805335b9acdb8aaec6f7b0e83b31c629691ca26d143154fb5",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "coconut": {
+      "concept_id": "coconut",
+      "database": "fdc",
+      "record_id": "170169",
+      "description": "Nuts, coconut meat, raw",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "479bde7a23fa335999e98b7a7108712e9f61eccaea8456aed9b331e4be1f702f",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "avocado": {
+      "concept_id": "avocado",
+      "database": "fdc",
+      "record_id": "171707",
+      "description": "Avocados, raw, Florida",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "4c9d0b58783717dc40bf8cb18ad85b3e6daba1ecb0206f060329531f1ecc2c4d",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "mushroom": {
+      "concept_id": "mushroom",
+      "database": "fdc",
+      "record_id": "1750346",
+      "description": "Mushrooms, shiitake",
+      "data_type": "Foundation",
+      "snapshot_hash": "ab952735e3f3f76410881b7553883868bbf1494af100a6737b85be73b67366ed",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "seaweed": {
+      "concept_id": "seaweed",
+      "database": "fdc",
+      "record_id": "168457",
+      "description": "Seaweed, kelp, raw",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "1dfd13d547ff22cd96a96b235d6794ba1809037b80cdb41f3371cfc173eb6945",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "pumpkin": {
+      "concept_id": "pumpkin",
+      "database": "fdc",
+      "record_id": "168448",
+      "description": "Pumpkin, raw",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "c6379fbf4c350cbf5bb383fa6b6eaa6d3ac61a260b3140729bb3f4cd7a85460e",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "pumpkin_seed": {
+      "concept_id": "pumpkin_seed",
+      "database": "fdc",
+      "record_id": "2515416",
+      "description": "pumpkin seeds (pepitas), raw",
+      "data_type": "Foundation",
+      "snapshot_hash": "0f9da8feb4ac237978e3adf08bb1e62975cb25c2c7db4f86acfde749a3f339a6",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "cabbage": {
+      "concept_id": "cabbage",
+      "database": "fdc",
+      "record_id": "169975",
+      "description": "Cabbage, raw",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "ba6ed81b0f7ca3257e83a83997f23500f04bcd2f5e4eeb14f4d4e40652347325",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "cauliflower": {
+      "concept_id": "cauliflower",
+      "database": "fdc",
+      "record_id": "2685573",
+      "description": "Cauliflower, raw",
+      "data_type": "Foundation",
+      "snapshot_hash": "24caf3ec3a2d35e44cb1a8e1b27526cafb1cf267d094a92512eed8586ac714e4",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "zucchini": {
+      "concept_id": "zucchini",
+      "database": "fdc",
+      "record_id": "2685584",
+      "description": "Squash, zucchini, raw",
+      "data_type": "Foundation",
+      "snapshot_hash": "53351390561f9dd8937402636e1dbd878e05746d1613072c283bfcf6cae82ea7",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "eggplant": {
+      "concept_id": "eggplant",
+      "database": "fdc",
+      "record_id": "2685577",
+      "description": "Eggplant, raw",
+      "data_type": "Foundation",
+      "snapshot_hash": "0c1affdcf6a2889840b33467a1231deb9ac101be9a61efda1782ff419f81cc06",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "asparagus": {
+      "concept_id": "asparagus",
+      "database": "fdc",
+      "record_id": "168389",
+      "description": "Asparagus, raw",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "caa233d9db06bfcca51b840fe6a7ef6cf914cd9125d29cbf8701499a3565569f",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "artichoke": {
+      "concept_id": "artichoke",
+      "database": "fdc",
+      "record_id": "169236",
+      "description": "Jerusalem-artichokes, raw",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "6bed90d9c77348b4daed76d1490fc812a6188f5930b6a454d6e3ccaf89b389a2",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "beet": {
+      "concept_id": "beet",
+      "database": "fdc",
+      "record_id": "2685576",
+      "description": "Beets, raw",
+      "data_type": "Foundation",
+      "snapshot_hash": "079c18ea5b2cdd5f6119598ab03c82db2f74d775c92e6a034b91677474bd45c0",
+      "release": "FDC_Foundation_2024-10-31",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "radish": {
+      "concept_id": "radish",
+      "database": "fdc",
+      "record_id": "169276",
+      "description": "Radishes, raw",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "045c7d79bc48e20617483362f98b51b8fc75855497247dbcaab9b6d8e6f4e87f",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "turnip": {
+      "concept_id": "turnip",
+      "database": "fdc",
+      "record_id": "170465",
+      "description": "Turnips, raw",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "5c476f2add0dd034556d10ff2cfc8028b2343648222b12f905b0cd7f4f415fb1",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "parsnip": {
+      "concept_id": "parsnip",
+      "database": "fdc",
+      "record_id": "170417",
+      "description": "Parsnips, raw",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "915be79b257d0f5c1f499de06fa07f3e4fec14d0e28c368bed563540872d0e29",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "leek": {
+      "concept_id": "leek",
+      "database": "fdc",
+      "record_id": "169246",
+      "description": "Leeks, (bulb and lower leaf-portion), raw",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "7abdbf5ed4086fe6524aacdb0431b820ff196b31eaac0964688cca8d59fc3c17",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "scallion": {
+      "concept_id": "scallion",
+      "database": "fdc",
+      "record_id": "170005",
+      "description": "Onions, spring or scallions (includes tops and bulb), raw",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "0202614ba6176bb7a4687d711007d18def0a017814c686172f2e423961b37d5e",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "cilantro": {
+      "concept_id": "cilantro",
+      "database": "fdc",
+      "record_id": "169997",
+      "description": "Coriander (cilantro) leaves, raw",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "632b4c96f343aaaaaaaaf9c28a072f3512ef5e493b2319e1192cedb70c11eeec",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "parsley": {
+      "concept_id": "parsley",
+      "database": "fdc",
+      "record_id": "170416",
+      "description": "Parsley, fresh",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "a03af4fb0742a89df0a9e61a13b4f293939bea9e39e07a9dd8444bedeaa1ce46",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "dill": {
+      "concept_id": "dill",
+      "database": "fdc",
+      "record_id": "172233",
+      "description": "Dill weed, fresh",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "24cbccda51d670a14475b7f137d272c519e72cddbf2fd7261290686fbffd2449",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "mint": {
+      "concept_id": "mint",
+      "database": "fdc",
+      "record_id": "173474",
+      "description": "Peppermint, fresh",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "5c6434bbfba05bc98b87c1cbf935ae08caee7ea076e87ac5c197879b1203d063",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "rosemary": {
+      "concept_id": "rosemary",
+      "database": "fdc",
+      "record_id": "173473",
+      "description": "Rosemary, fresh",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "cd345c91cc393aa014fb57a4dd2a4cd8f45678cb79dabbf0835c02ebae1ea02b",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "sage": {
+      "concept_id": "sage",
+      "database": "fdc",
+      "record_id": "167694",
+      "description": "Sausage, turkey and pork, fresh, bulk, patty or link, cooked",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "7ed3c6108b0717b53c071be8daeb205128c5dd290c92fb823293bb641fbef01b",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "bay_leaf": {
+      "concept_id": "bay_leaf",
+      "database": "fdc",
+      "record_id": "170917",
+      "description": "Spices, bay leaf",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "dfe4b40f9dfa46db9d6eccea9bf81d76690cf857eb34c4395ba662070db81b9d",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    },
+    "mustard_seed": {
+      "concept_id": "mustard_seed",
+      "database": "fdc",
+      "record_id": "170929",
+      "description": "Spices, mustard seed, ground",
+      "data_type": "SR Legacy",
+      "snapshot_hash": "0558ccabae25cf0ac09366113291e46031ecf31e37cc095a770554b938094959",
+      "release": "FDC_SR_Legacy_2018-04",
+      "source_tier": 1,
+      "evidence_grade": "manual_prior",
+      "relation_type": "exact_synonym"
+    }
+  },
+  "synonyms": {
+    "water": [
+      {
+        "phrase": "water",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "eau",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "sodium_chloride": [
+      {
+        "phrase": "salt",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "sea salt",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "sodium chloride",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "sucrose": [
+      {
+        "phrase": "sugar",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "sucrose",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "cane sugar",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "wheat_flour": [
+      {
+        "phrase": "wheat flour",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "whole wheat flour",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "oats": [
+      {
+        "phrase": "oats",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "oat",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "rolled oats",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "canola_oil": [
+      {
+        "phrase": "canola oil",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "rapeseed oil",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "fluid_milk": [
+      {
+        "phrase": "milk",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "whole milk",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "2% milk",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "bakers_yeast": [
+      {
+        "phrase": "yeast",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "baker's yeast",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "honey": [
+      {
+        "phrase": "honey",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "butter": [
+      {
+        "phrase": "butter",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "egg_whole": [
+      {
+        "phrase": "egg",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "whole egg",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "liquid whole egg",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "rice": [
+      {
+        "phrase": "rice",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "corn_syrup": [
+      {
+        "phrase": "corn syrup",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "cocoa_powder": [
+      {
+        "phrase": "cocoa",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "cacao",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "peanut": [
+      {
+        "phrase": "peanut",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "peanuts",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "soy_sauce": [
+      {
+        "phrase": "soy sauce",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "olive_oil": [
+      {
+        "phrase": "olive oil",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "sunflower_oil": [
+      {
+        "phrase": "sunflower oil",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "coconut_oil": [
+      {
+        "phrase": "coconut oil",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "vegetable_oil": [
+      {
+        "phrase": "vegetable oil",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "sodium_bicarbonate": [
+      {
+        "phrase": "baking soda",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "sodium bicarbonate",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "calcium_carbonate": [
+      {
+        "phrase": "calcium carbonate",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "vitamin_d": [
+      {
+        "phrase": "vitamin d",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "vitamin_c": [
+      {
+        "phrase": "vitamin c",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "ascorbic acid",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "niacin": [
+      {
+        "phrase": "niacin",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "thiamin": [
+      {
+        "phrase": "thiamin",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "thiamine",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "riboflavin": [
+      {
+        "phrase": "riboflavin",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "potassium_chloride": [
+      {
+        "phrase": "potassium chloride",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "magnesium": [
+      {
+        "phrase": "magnesium",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "tomato_paste": [
+      {
+        "phrase": "tomato paste",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "onion": [
+      {
+        "phrase": "onion",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "onions",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "garlic": [
+      {
+        "phrase": "garlic",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "carrot": [
+      {
+        "phrase": "carrot",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "carrots",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "celery": [
+      {
+        "phrase": "celery",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "chicken": [
+      {
+        "phrase": "chicken",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "beef": [
+      {
+        "phrase": "beef",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "pork": [
+      {
+        "phrase": "pork",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "turkey": [
+      {
+        "phrase": "turkey",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "salmon": [
+      {
+        "phrase": "salmon",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "tuna": [
+      {
+        "phrase": "tuna",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "shrimp": [
+      {
+        "phrase": "shrimp",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "tofu": [
+      {
+        "phrase": "tofu",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "soy_protein_isolate": [
+      {
+        "phrase": "soy protein isolate",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "whey_protein": [
+      {
+        "phrase": "whey protein",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "casein": [
+      {
+        "phrase": "casein",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "lactose": [
+      {
+        "phrase": "lactose",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "cream": [
+      {
+        "phrase": "cream",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "heavy cream",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "cheese_cheddar": [
+      {
+        "phrase": "cheddar",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "cheese",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "yogurt": [
+      {
+        "phrase": "yogurt",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "yoghurt",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "nonfat_dry_milk": [
+      {
+        "phrase": "nonfat dry milk",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "milk powder",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "apple": [
+      {
+        "phrase": "apple",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "banana": [
+      {
+        "phrase": "banana",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "orange": [
+      {
+        "phrase": "orange",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "lemon": [
+      {
+        "phrase": "lemon",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "lime": [
+      {
+        "phrase": "lime",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "grape": [
+      {
+        "phrase": "grape",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "strawberry": [
+      {
+        "phrase": "strawberry",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "blueberry": [
+      {
+        "phrase": "blueberry",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "raisin": [
+      {
+        "phrase": "raisin",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "date": [
+      {
+        "phrase": "date",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "dates",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "potato": [
+      {
+        "phrase": "potato",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "sweet_potato": [
+      {
+        "phrase": "sweet potato",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "spinach": [
+      {
+        "phrase": "spinach",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "broccoli": [
+      {
+        "phrase": "broccoli",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "kale": [
+      {
+        "phrase": "kale",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "lettuce": [
+      {
+        "phrase": "lettuce",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "tomato": [
+      {
+        "phrase": "tomato",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "cucumber": [
+      {
+        "phrase": "cucumber",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "pepper_bell": [
+      {
+        "phrase": "bell pepper",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "sweet pepper",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "corn": [
+      {
+        "phrase": "corn",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "maize",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "green_beans": [
+      {
+        "phrase": "green bean",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "peas": [
+      {
+        "phrase": "peas",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "green peas",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "lentils": [
+      {
+        "phrase": "lentils",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "lentil",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "chickpeas": [
+      {
+        "phrase": "chickpea",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "garbanzo",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "black_beans": [
+      {
+        "phrase": "black bean",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "kidney_beans": [
+      {
+        "phrase": "kidney bean",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "almond": [
+      {
+        "phrase": "almond",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "almonds",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "walnut": [
+      {
+        "phrase": "walnut",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "pecan": [
+      {
+        "phrase": "pecan",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "cashew": [
+      {
+        "phrase": "cashew",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "hazelnut": [
+      {
+        "phrase": "hazelnut",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "sunflower_seed": [
+      {
+        "phrase": "sunflower seed",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "sesame_seed": [
+      {
+        "phrase": "sesame",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "flax_seed": [
+      {
+        "phrase": "flax",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "linseed",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "chia_seed": [
+      {
+        "phrase": "chia",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "barley": [
+      {
+        "phrase": "barley",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "rye": [
+      {
+        "phrase": "rye",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "quinoa": [
+      {
+        "phrase": "quinoa",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "millet": [
+      {
+        "phrase": "millet",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "sorghum": [
+      {
+        "phrase": "sorghum",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "amaranth": [
+      {
+        "phrase": "amaranth",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "buckwheat": [
+      {
+        "phrase": "buckwheat",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "cornmeal": [
+      {
+        "phrase": "cornmeal",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "corn meal",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "rice_flour": [
+      {
+        "phrase": "rice flour",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "corn_flour": [
+      {
+        "phrase": "corn flour",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "oat_flour": [
+      {
+        "phrase": "oat flour",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "potato_starch": [
+      {
+        "phrase": "potato starch",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "tapioca_starch": [
+      {
+        "phrase": "tapioca",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "wheat_starch": [
+      {
+        "phrase": "wheat starch",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "brown_rice": [
+      {
+        "phrase": "brown rice",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "white_rice": [
+      {
+        "phrase": "white rice",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "long grain rice",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "pasta": [
+      {
+        "phrase": "pasta",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "spaghetti",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "macaroni",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "bread": [
+      {
+        "phrase": "bread",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "wheat bread",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "vinegar": [
+      {
+        "phrase": "vinegar",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "mustard": [
+      {
+        "phrase": "mustard",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "ketchup": [
+      {
+        "phrase": "ketchup",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "catsup",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "mayonnaise": [
+      {
+        "phrase": "mayonnaise",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "mayo",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "soybean": [
+      {
+        "phrase": "soybean",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "soy bean",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "soy_milk": [
+      {
+        "phrase": "soy milk",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "almond_milk": [
+      {
+        "phrase": "almond milk",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "oat_milk": [
+      {
+        "phrase": "oat milk",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "oat beverage",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "coconut_milk": [
+      {
+        "phrase": "coconut milk",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "maple_syrup": [
+      {
+        "phrase": "maple syrup",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "molasses": [
+      {
+        "phrase": "molasses",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "agave": [
+      {
+        "phrase": "agave",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "stevia": [
+      {
+        "phrase": "stevia",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "aspartame": [
+      {
+        "phrase": "aspartame",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "sucralose": [
+      {
+        "phrase": "sucralose",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "high_fructose_corn_syrup": [
+      {
+        "phrase": "high fructose corn syrup",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "fructose": [
+      {
+        "phrase": "fructose",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "cocoa_butter": [
+      {
+        "phrase": "cocoa butter",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "chocolate_liquor": [
+      {
+        "phrase": "chocolate liquor",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "cocoa mass",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "vanilla_extract": [
+      {
+        "phrase": "vanilla extract",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "vanilla",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "cinnamon": [
+      {
+        "phrase": "cinnamon",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "black_pepper": [
+      {
+        "phrase": "black pepper",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "pepper",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "paprika": [
+      {
+        "phrase": "paprika",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "cumin": [
+      {
+        "phrase": "cumin",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "oregano": [
+      {
+        "phrase": "oregano",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "basil": [
+      {
+        "phrase": "basil",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "thyme": [
+      {
+        "phrase": "thyme",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "ginger": [
+      {
+        "phrase": "ginger",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "turmeric": [
+      {
+        "phrase": "turmeric",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "nutmeg": [
+      {
+        "phrase": "nutmeg",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "clove": [
+      {
+        "phrase": "clove",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "cloves",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "cayenne": [
+      {
+        "phrase": "cayenne",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "chili_powder": [
+      {
+        "phrase": "chili powder",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "garlic_powder": [
+      {
+        "phrase": "garlic powder",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "onion_powder": [
+      {
+        "phrase": "onion powder",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "guar_gum": [
+      {
+        "phrase": "guar gum",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "pectin": [
+      {
+        "phrase": "pectin",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "lecithin": [
+      {
+        "phrase": "lecithin",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "sodium_benzoate": [
+      {
+        "phrase": "sodium benzoate",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "potassium_sorbate": [
+      {
+        "phrase": "potassium sorbate",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "gelatin": [
+      {
+        "phrase": "gelatin",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "gelatine",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "agar": [
+      {
+        "phrase": "agar",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "baking_powder": [
+      {
+        "phrase": "baking powder",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "cream_of_tartar": [
+      {
+        "phrase": "cream of tartar",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "corn_starch": [
+      {
+        "phrase": "corn starch",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "cornstarch",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "arrowroot": [
+      {
+        "phrase": "arrowroot",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "coffee": [
+      {
+        "phrase": "coffee",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "tea": [
+      {
+        "phrase": "tea",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "black tea",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "green tea",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "caffeine": [
+      {
+        "phrase": "caffeine",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "caramel_color": [
+      {
+        "phrase": "caramel color",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "caramel colour",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "annatto": [
+      {
+        "phrase": "annatto",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "turmeric_color": [
+      {
+        "phrase": "turmeric extract",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "beet_juice_color": [
+      {
+        "phrase": "beet juice",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "beetroot juice",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "vitamin_a": [
+      {
+        "phrase": "vitamin a",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "retinol",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "vitamin_e": [
+      {
+        "phrase": "vitamin e",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "tocopherol",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "vitamin_b1": [
+      {
+        "phrase": "vitamin b1",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "thiamin",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "vitamin_b2": [
+      {
+        "phrase": "vitamin b2",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "riboflavin",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "vitamin_b6": [
+      {
+        "phrase": "vitamin b6",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "pyridoxine",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "vitamin_b12": [
+      {
+        "phrase": "vitamin b12",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "cobalamin",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "pantothenic_acid": [
+      {
+        "phrase": "pantothenic acid",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "choline": [
+      {
+        "phrase": "choline",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "selenium": [
+      {
+        "phrase": "selenium",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "phosphorus": [
+      {
+        "phrase": "phosphorus",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "chloride": [
+      {
+        "phrase": "chloride",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "apple_juice_concentrate": [
+      {
+        "phrase": "apple juice concentrate",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "orange_juice_concentrate": [
+      {
+        "phrase": "orange juice concentrate",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "grape_juice": [
+      {
+        "phrase": "grape juice",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "apple_juice": [
+      {
+        "phrase": "apple juice",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "orange_juice": [
+      {
+        "phrase": "orange juice",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "coconut_extract": [
+      {
+        "phrase": "coconut extract",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "vanilla": [
+      {
+        "phrase": "vanilla",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "coconut": [
+      {
+        "phrase": "coconut",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "avocado": [
+      {
+        "phrase": "avocado",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "mushroom": [
+      {
+        "phrase": "mushroom",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "seaweed": [
+      {
+        "phrase": "seaweed",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "nori",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "kelp",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "pumpkin": [
+      {
+        "phrase": "pumpkin",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "pumpkin_seed": [
+      {
+        "phrase": "pumpkin seed",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "cabbage": [
+      {
+        "phrase": "cabbage",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "cauliflower": [
+      {
+        "phrase": "cauliflower",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "zucchini": [
+      {
+        "phrase": "zucchini",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "eggplant": [
+      {
+        "phrase": "eggplant",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "asparagus": [
+      {
+        "phrase": "asparagus",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "artichoke": [
+      {
+        "phrase": "artichoke",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "beet": [
+      {
+        "phrase": "beet",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "beets",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "radish": [
+      {
+        "phrase": "radish",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "turnip": [
+      {
+        "phrase": "turnip",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "parsnip": [
+      {
+        "phrase": "parsnip",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "leek": [
+      {
+        "phrase": "leek",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "scallion": [
+      {
+        "phrase": "scallion",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "green onion",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "cilantro": [
+      {
+        "phrase": "cilantro",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "coriander",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "parsley": [
+      {
+        "phrase": "parsley",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "dill": [
+      {
+        "phrase": "dill",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "mint": [
+      {
+        "phrase": "mint",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      },
+      {
+        "phrase": "peppermint",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "rosemary": [
+      {
+        "phrase": "rosemary",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "sage": [
+      {
+        "phrase": "sage",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "bay_leaf": [
+      {
+        "phrase": "bay leaf",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ],
+    "mustard_seed": [
+      {
+        "phrase": "mustard seed",
+        "relation_type": "lexical_variant",
+        "evidence_grade": "manual_prior"
+      }
+    ]
+  }
+}

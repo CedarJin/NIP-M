@@ -1,0 +1,8 @@
+{
+  "version": "0.6.0",
+  "statistical_benchmark_status": "pilot_structured",
+  "reference_regression_count": 30,
+  "statistical_benchmark_target": 400,
+  "pilot_manifest": "data/benchmark/pilot/manifest.json",
+  "iaa_pilot_report": "data/annotation/iaa_pilot.json"
+}

@@ -1,0 +1,1 @@
+"""NIP-M adapters package."""

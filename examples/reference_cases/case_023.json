@@ -1,0 +1,22 @@
+{
+  "case_id": "case_023",
+  "stratum": "flat_label",
+  "raw_text": "INGREDIENTS: SOY PROTEIN ISOLATE, CANOLA OIL, SALT.",
+  "declared_panel": [
+    {
+      "value": 100,
+      "unit": "kcal",
+      "basis": "per_serving"
+    }
+  ],
+  "serving_size": "1 serving",
+  "category": "meat_alternative",
+  "expected_features": {
+    "node_count": 3,
+    "node_texts": [
+      "SOY PROTEIN ISOLATE",
+      "CANOLA OIL",
+      "SALT"
+    ]
+  }
+}

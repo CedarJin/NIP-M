@@ -1,0 +1,40 @@
+{
+  "case_id": "case_016",
+  "stratum": "nested_composite",
+  "raw_text": "INGREDIENTS: ENRICHED CORN MEAL (CORN MEAL, FERROUS SULFATE, NIACIN, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID), VEGETABLE OIL.",
+  "declared_panel": [
+    {
+      "value": 100,
+      "unit": "kcal",
+      "basis": "per_serving"
+    }
+  ],
+  "serving_size": "1 serving",
+  "category": "snack",
+  "expected_features": {
+    "node_count": 8,
+    "node_texts": [
+      "ENRICHED CORN MEAL",
+      "CORN MEAL",
+      "FERROUS SULFATE",
+      "NIACIN",
+      "THIAMIN MONONITRATE",
+      "RIBOFLAVIN",
+      "FOLIC ACID",
+      "VEGETABLE OIL"
+    ],
+    "parent_child_edges": [
+      {
+        "parent": "ENRICHED CORN MEAL",
+        "children": [
+          "CORN MEAL",
+          "FERROUS SULFATE",
+          "NIACIN",
+          "THIAMIN MONONITRATE",
+          "RIBOFLAVIN",
+          "FOLIC ACID"
+        ]
+      }
+    ]
+  }
+}

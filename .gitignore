@@ -1,0 +1,58 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Test / lint caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.hypothesis/
+.coverage
+coverage.xml
+htmlcov/
+
+# Data snapshots (large files; use git-lfs or external mount)
+data/snapshots/
+data/*.parquet
+data/*.csv
+data/*.db
+evidence_store/*.db
+
+# Local environment
+.env
+.env.local
+
+# Docker volumes
+postgres-data/
+minio-data/

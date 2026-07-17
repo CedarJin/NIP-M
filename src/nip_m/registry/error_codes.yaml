@@ -1,0 +1,94 @@
+registry:
+  version: "0.6.0"
+  error_codes:
+    - code: SCHEMA_VALIDATION_ERROR
+      severity: error
+      message_template: "Schema validation failed: {detail}"
+
+    - code: SCHEMA_VERSION_UNSUPPORTED
+      severity: error
+      message_template: "Unsupported schema version: {version}"
+
+    - code: NORMALIZE_MASS_CONVERSION_FAILED
+      severity: error
+      message_template: "Could not resolve serving mass/volume conversion: {detail}"
+
+    - code: PARSE_UNBALANCED_PARENTHESES
+      severity: error
+      message_template: "Unbalanced parentheses in ingredient label."
+
+    - code: TREE_VALIDATION_FAILED
+      severity: error
+      message_template: "Ingredient tree validation failed: {detail}"
+
+    - code: TREE_CYCLE_DETECTED
+      severity: error
+      message_template: "Ingredient tree contains a cycle involving node {node_id}."
+
+    - code: TREE_PARENT_CHILD_MISMATCH
+      severity: error
+      message_template: "Parent/child pointer mismatch for node {node_id}."
+
+    - code: TREE_SPAN_VIOLATION
+      severity: error
+      message_template: "Span violation: {detail}"
+
+    - code: TREE_UNBALANCED_PARENTHESES
+      severity: error
+      message_template: "Unbalanced parentheses in ingredient label."
+
+    - code: TREE_UNRESOLVED_FRAGMENT
+      severity: partial
+      message_template: "Could not parse ingredient fragment: {fragment}"
+
+    - code: INTERPRETATION_UNRESOLVED
+      severity: partial
+      message_template: "Could not interpret ingredient attributes: {attributes}"
+
+    - code: SEARCH_NO_CANDIDATES
+      severity: abstain
+      message_template: "No database candidates found for intent."
+
+    - code: RECORD_VALIDATION_FAILED
+      severity: error
+      message_template: "Food record validation failed: {detail}"
+
+    - code: ROLE_UNCERTAIN
+      severity: partial
+      message_template: "Ingredient role classified as uncertain: {detail}"
+
+    - code: PROXY_SELECTION_ABSTAIN
+      severity: abstain
+      message_template: "Proxy selection abstained: {detail}"
+
+    - code: CONSTRAINT_INTERPRETATION_AMBIGUOUS
+      severity: abstain
+      message_template: "Label constraint interpretation ambiguous: {detail}"
+
+    - code: SOLVER_INFEASIBLE
+      severity: abstain
+      message_template: "Solver returned infeasible for current mapping."
+
+    - code: MAPPING_OSCILLATION_DETECTED
+      severity: abstain
+      message_template: "Mapping oscillation detected (A→B→A)."
+
+    - code: SOLVER_BUDGET_EXHAUSTED
+      severity: abstain
+      message_template: "Solver budget exhausted; expert review recommended."
+
+    - code: EXPERT_REVIEW_DUPLICATE
+      severity: success
+      message_template: "Duplicate expert review request; returning original record."
+
+    - code: EXPERT_REVIEW_VALIDATION_FAILED
+      severity: error
+      message_template: "Expert review validation failed: {detail}"
+
+    - code: RULE_NOT_IMPLEMENTED
+      severity: abstain
+      message_template: "Rule {rule_id} is not yet implemented."
+
+    - code: RULE_NOT_FOUND
+      severity: error
+      message_template: "Referenced rule {rule_id} not found in registry."

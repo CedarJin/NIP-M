@@ -1,0 +1,22 @@
+{
+  "case_id": "case_025",
+  "stratum": "flat_label",
+  "raw_text": "INGREDIENTS: WHEAT STARCH, MODIFIED FOOD STARCH, SALT.",
+  "declared_panel": [
+    {
+      "value": 100,
+      "unit": "kcal",
+      "basis": "per_serving"
+    }
+  ],
+  "serving_size": "1 serving",
+  "category": "bakery",
+  "expected_features": {
+    "node_count": 3,
+    "node_texts": [
+      "WHEAT STARCH",
+      "MODIFIED FOOD STARCH",
+      "SALT"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "case_id": "case_007_explicit_percentages",
+  "stratum": "explicit_percentage",
+  "raw_text": "INGREDIENTS: WHEAT FLOUR (45%), SUGAR (25%), WATER (20%), SALT (10%).",
+  "declared_panel": [
+    {"value": 200, "unit": "kcal", "basis": "per_serving"}
+  ],
+  "serving_size": "100g",
+  "category": "mix",
+  "expected_features": {
+    "node_count": 4,
+    "nodes_with_percentage": ["WHEAT FLOUR", "SUGAR", "WATER", "SALT"]
+  }
+}

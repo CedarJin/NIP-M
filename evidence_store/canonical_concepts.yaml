@@ -1,0 +1,866 @@
+version: 0.6.0
+concepts:
+  water:
+    phrases:
+    - water
+    - eau
+    lexical_variants: []
+  sodium_chloride:
+    phrases:
+    - salt
+    - sea salt
+    - sodium chloride
+    lexical_variants: []
+  sucrose:
+    phrases:
+    - sugar
+    - sucrose
+    - cane sugar
+    lexical_variants: []
+  wheat_flour:
+    phrases:
+    - wheat flour
+    - whole wheat flour
+    lexical_variants: []
+  oats:
+    phrases:
+    - oats
+    - oat
+    - rolled oats
+    lexical_variants: []
+  canola_oil:
+    phrases:
+    - canola oil
+    - rapeseed oil
+    lexical_variants: []
+  fluid_milk:
+    phrases:
+    - milk
+    - whole milk
+    - 2% milk
+    lexical_variants: []
+  bakers_yeast:
+    phrases:
+    - yeast
+    - baker's yeast
+    lexical_variants: []
+  honey:
+    phrases:
+    - honey
+    lexical_variants: []
+  butter:
+    phrases:
+    - butter
+    lexical_variants: []
+  egg_whole:
+    phrases:
+    - egg
+    - whole egg
+    - liquid whole egg
+    lexical_variants: []
+  rice:
+    phrases:
+    - rice
+    lexical_variants: []
+  corn_syrup:
+    phrases:
+    - corn syrup
+    lexical_variants: []
+  cocoa_powder:
+    phrases:
+    - cocoa
+    - cacao
+    lexical_variants: []
+  peanut:
+    phrases:
+    - peanut
+    - peanuts
+    lexical_variants: []
+  soy_sauce:
+    phrases:
+    - soy sauce
+    lexical_variants: []
+  olive_oil:
+    phrases:
+    - olive oil
+    lexical_variants: []
+  sunflower_oil:
+    phrases:
+    - sunflower oil
+    lexical_variants: []
+  coconut_oil:
+    phrases:
+    - coconut oil
+    lexical_variants: []
+  vegetable_oil:
+    phrases:
+    - vegetable oil
+    lexical_variants: []
+  sodium_bicarbonate:
+    phrases:
+    - baking soda
+    - sodium bicarbonate
+    lexical_variants: []
+  calcium_carbonate:
+    phrases:
+    - calcium carbonate
+    lexical_variants: []
+  vitamin_d:
+    phrases:
+    - vitamin d
+    lexical_variants: []
+  vitamin_c:
+    phrases:
+    - vitamin c
+    - ascorbic acid
+    lexical_variants: []
+  niacin:
+    phrases:
+    - niacin
+    lexical_variants: []
+  thiamin:
+    phrases:
+    - thiamin
+    - thiamine
+    lexical_variants: []
+  riboflavin:
+    phrases:
+    - riboflavin
+    lexical_variants: []
+  potassium_chloride:
+    phrases:
+    - potassium chloride
+    lexical_variants: []
+  magnesium:
+    phrases:
+    - magnesium
+    lexical_variants: []
+  tomato_paste:
+    phrases:
+    - tomato paste
+    lexical_variants: []
+  onion:
+    phrases:
+    - onion
+    - onions
+    lexical_variants: []
+  garlic:
+    phrases:
+    - garlic
+    lexical_variants: []
+  carrot:
+    phrases:
+    - carrot
+    - carrots
+    lexical_variants: []
+  celery:
+    phrases:
+    - celery
+    lexical_variants: []
+  chicken:
+    phrases:
+    - chicken
+    lexical_variants: []
+  beef:
+    phrases:
+    - beef
+    lexical_variants: []
+  pork:
+    phrases:
+    - pork
+    lexical_variants: []
+  turkey:
+    phrases:
+    - turkey
+    lexical_variants: []
+  salmon:
+    phrases:
+    - salmon
+    lexical_variants: []
+  tuna:
+    phrases:
+    - tuna
+    lexical_variants: []
+  shrimp:
+    phrases:
+    - shrimp
+    lexical_variants: []
+  tofu:
+    phrases:
+    - tofu
+    lexical_variants: []
+  soy_protein_isolate:
+    phrases:
+    - soy protein isolate
+    lexical_variants: []
+  whey_protein:
+    phrases:
+    - whey protein
+    lexical_variants: []
+  casein:
+    phrases:
+    - casein
+    lexical_variants: []
+  lactose:
+    phrases:
+    - lactose
+    lexical_variants: []
+  cream:
+    phrases:
+    - cream
+    - heavy cream
+    lexical_variants: []
+  cheese_cheddar:
+    phrases:
+    - cheddar
+    - cheese
+    lexical_variants: []
+  yogurt:
+    phrases:
+    - yogurt
+    - yoghurt
+    lexical_variants: []
+  nonfat_dry_milk:
+    phrases:
+    - nonfat dry milk
+    - milk powder
+    lexical_variants: []
+  apple:
+    phrases:
+    - apple
+    lexical_variants: []
+  banana:
+    phrases:
+    - banana
+    lexical_variants: []
+  orange:
+    phrases:
+    - orange
+    lexical_variants: []
+  lemon:
+    phrases:
+    - lemon
+    lexical_variants: []
+  lime:
+    phrases:
+    - lime
+    lexical_variants: []
+  grape:
+    phrases:
+    - grape
+    lexical_variants: []
+  strawberry:
+    phrases:
+    - strawberry
+    lexical_variants: []
+  blueberry:
+    phrases:
+    - blueberry
+    lexical_variants: []
+  raisin:
+    phrases:
+    - raisin
+    lexical_variants: []
+  date:
+    phrases:
+    - date
+    - dates
+    lexical_variants: []
+  potato:
+    phrases:
+    - potato
+    lexical_variants: []
+  sweet_potato:
+    phrases:
+    - sweet potato
+    lexical_variants: []
+  spinach:
+    phrases:
+    - spinach
+    lexical_variants: []
+  broccoli:
+    phrases:
+    - broccoli
+    lexical_variants: []
+  kale:
+    phrases:
+    - kale
+    lexical_variants: []
+  lettuce:
+    phrases:
+    - lettuce
+    lexical_variants: []
+  tomato:
+    phrases:
+    - tomato
+    lexical_variants: []
+  cucumber:
+    phrases:
+    - cucumber
+    lexical_variants: []
+  pepper_bell:
+    phrases:
+    - bell pepper
+    - sweet pepper
+    lexical_variants: []
+  corn:
+    phrases:
+    - corn
+    - maize
+    lexical_variants: []
+  green_beans:
+    phrases:
+    - green bean
+    lexical_variants: []
+  peas:
+    phrases:
+    - peas
+    - green peas
+    lexical_variants: []
+  lentils:
+    phrases:
+    - lentils
+    - lentil
+    lexical_variants: []
+  chickpeas:
+    phrases:
+    - chickpea
+    - garbanzo
+    lexical_variants: []
+  black_beans:
+    phrases:
+    - black bean
+    lexical_variants: []
+  kidney_beans:
+    phrases:
+    - kidney bean
+    lexical_variants: []
+  almond:
+    phrases:
+    - almond
+    - almonds
+    lexical_variants: []
+  walnut:
+    phrases:
+    - walnut
+    lexical_variants: []
+  pecan:
+    phrases:
+    - pecan
+    lexical_variants: []
+  cashew:
+    phrases:
+    - cashew
+    lexical_variants: []
+  hazelnut:
+    phrases:
+    - hazelnut
+    lexical_variants: []
+  sunflower_seed:
+    phrases:
+    - sunflower seed
+    lexical_variants: []
+  sesame_seed:
+    phrases:
+    - sesame
+    lexical_variants: []
+  flax_seed:
+    phrases:
+    - flax
+    - linseed
+    lexical_variants: []
+  chia_seed:
+    phrases:
+    - chia
+    lexical_variants: []
+  barley:
+    phrases:
+    - barley
+    lexical_variants: []
+  rye:
+    phrases:
+    - rye
+    lexical_variants: []
+  quinoa:
+    phrases:
+    - quinoa
+    lexical_variants: []
+  millet:
+    phrases:
+    - millet
+    lexical_variants: []
+  sorghum:
+    phrases:
+    - sorghum
+    lexical_variants: []
+  amaranth:
+    phrases:
+    - amaranth
+    lexical_variants: []
+  buckwheat:
+    phrases:
+    - buckwheat
+    lexical_variants: []
+  cornmeal:
+    phrases:
+    - cornmeal
+    - corn meal
+    lexical_variants: []
+  rice_flour:
+    phrases:
+    - rice flour
+    lexical_variants: []
+  corn_flour:
+    phrases:
+    - corn flour
+    lexical_variants: []
+  oat_flour:
+    phrases:
+    - oat flour
+    lexical_variants: []
+  potato_starch:
+    phrases:
+    - potato starch
+    lexical_variants: []
+  tapioca_starch:
+    phrases:
+    - tapioca
+    lexical_variants: []
+  wheat_starch:
+    phrases:
+    - wheat starch
+    lexical_variants: []
+  brown_rice:
+    phrases:
+    - brown rice
+    lexical_variants: []
+  white_rice:
+    phrases:
+    - white rice
+    - long grain rice
+    lexical_variants: []
+  pasta:
+    phrases:
+    - pasta
+    - spaghetti
+    - macaroni
+    lexical_variants: []
+  bread:
+    phrases:
+    - bread
+    - wheat bread
+    lexical_variants: []
+  vinegar:
+    phrases:
+    - vinegar
+    lexical_variants: []
+  mustard:
+    phrases:
+    - mustard
+    lexical_variants: []
+  ketchup:
+    phrases:
+    - ketchup
+    - catsup
+    lexical_variants: []
+  mayonnaise:
+    phrases:
+    - mayonnaise
+    - mayo
+    lexical_variants: []
+  soybean:
+    phrases:
+    - soybean
+    - soy bean
+    lexical_variants: []
+  soy_milk:
+    phrases:
+    - soy milk
+    lexical_variants: []
+  almond_milk:
+    phrases:
+    - almond milk
+    lexical_variants: []
+  oat_milk:
+    phrases:
+    - oat milk
+    - oat beverage
+    lexical_variants: []
+  coconut_milk:
+    phrases:
+    - coconut milk
+    lexical_variants: []
+  maple_syrup:
+    phrases:
+    - maple syrup
+    lexical_variants: []
+  molasses:
+    phrases:
+    - molasses
+    lexical_variants: []
+  agave:
+    phrases:
+    - agave
+    lexical_variants: []
+  stevia:
+    phrases:
+    - stevia
+    lexical_variants: []
+  aspartame:
+    phrases:
+    - aspartame
+    lexical_variants: []
+  sucralose:
+    phrases:
+    - sucralose
+    lexical_variants: []
+  high_fructose_corn_syrup:
+    phrases:
+    - high fructose corn syrup
+    lexical_variants: []
+  fructose:
+    phrases:
+    - fructose
+    lexical_variants: []
+  cocoa_butter:
+    phrases:
+    - cocoa butter
+    lexical_variants: []
+  chocolate_liquor:
+    phrases:
+    - chocolate liquor
+    - cocoa mass
+    lexical_variants: []
+  vanilla_extract:
+    phrases:
+    - vanilla extract
+    - vanilla
+    lexical_variants: []
+  cinnamon:
+    phrases:
+    - cinnamon
+    lexical_variants: []
+  black_pepper:
+    phrases:
+    - black pepper
+    - pepper
+    lexical_variants: []
+  paprika:
+    phrases:
+    - paprika
+    lexical_variants: []
+  cumin:
+    phrases:
+    - cumin
+    lexical_variants: []
+  oregano:
+    phrases:
+    - oregano
+    lexical_variants: []
+  basil:
+    phrases:
+    - basil
+    lexical_variants: []
+  thyme:
+    phrases:
+    - thyme
+    lexical_variants: []
+  ginger:
+    phrases:
+    - ginger
+    lexical_variants: []
+  turmeric:
+    phrases:
+    - turmeric
+    lexical_variants: []
+  nutmeg:
+    phrases:
+    - nutmeg
+    lexical_variants: []
+  clove:
+    phrases:
+    - clove
+    - cloves
+    lexical_variants: []
+  cayenne:
+    phrases:
+    - cayenne
+    lexical_variants: []
+  chili_powder:
+    phrases:
+    - chili powder
+    lexical_variants: []
+  garlic_powder:
+    phrases:
+    - garlic powder
+    lexical_variants: []
+  onion_powder:
+    phrases:
+    - onion powder
+    lexical_variants: []
+  guar_gum:
+    phrases:
+    - guar gum
+    lexical_variants: []
+  pectin:
+    phrases:
+    - pectin
+    lexical_variants: []
+  lecithin:
+    phrases:
+    - lecithin
+    lexical_variants: []
+  sodium_benzoate:
+    phrases:
+    - sodium benzoate
+    lexical_variants: []
+  potassium_sorbate:
+    phrases:
+    - potassium sorbate
+    lexical_variants: []
+  gelatin:
+    phrases:
+    - gelatin
+    - gelatine
+    lexical_variants: []
+  agar:
+    phrases:
+    - agar
+    lexical_variants: []
+  baking_powder:
+    phrases:
+    - baking powder
+    lexical_variants: []
+  cream_of_tartar:
+    phrases:
+    - cream of tartar
+    lexical_variants: []
+  corn_starch:
+    phrases:
+    - corn starch
+    - cornstarch
+    lexical_variants: []
+  arrowroot:
+    phrases:
+    - arrowroot
+    lexical_variants: []
+  coffee:
+    phrases:
+    - coffee
+    lexical_variants: []
+  tea:
+    phrases:
+    - tea
+    - black tea
+    - green tea
+    lexical_variants: []
+  caffeine:
+    phrases:
+    - caffeine
+    lexical_variants: []
+  caramel_color:
+    phrases:
+    - caramel color
+    - caramel colour
+    lexical_variants: []
+  annatto:
+    phrases:
+    - annatto
+    lexical_variants: []
+  turmeric_color:
+    phrases:
+    - turmeric extract
+    lexical_variants: []
+  beet_juice_color:
+    phrases:
+    - beet juice
+    - beetroot juice
+    lexical_variants: []
+  vitamin_a:
+    phrases:
+    - vitamin a
+    - retinol
+    lexical_variants: []
+  vitamin_e:
+    phrases:
+    - vitamin e
+    - tocopherol
+    lexical_variants: []
+  vitamin_b1:
+    phrases:
+    - vitamin b1
+    - thiamin
+    lexical_variants: []
+  vitamin_b2:
+    phrases:
+    - vitamin b2
+    - riboflavin
+    lexical_variants: []
+  vitamin_b6:
+    phrases:
+    - vitamin b6
+    - pyridoxine
+    lexical_variants: []
+  vitamin_b12:
+    phrases:
+    - vitamin b12
+    - cobalamin
+    lexical_variants: []
+  pantothenic_acid:
+    phrases:
+    - pantothenic acid
+    lexical_variants: []
+  choline:
+    phrases:
+    - choline
+    lexical_variants: []
+  selenium:
+    phrases:
+    - selenium
+    lexical_variants: []
+  phosphorus:
+    phrases:
+    - phosphorus
+    lexical_variants: []
+  chloride:
+    phrases:
+    - chloride
+    lexical_variants: []
+  apple_juice_concentrate:
+    phrases:
+    - apple juice concentrate
+    lexical_variants: []
+  orange_juice_concentrate:
+    phrases:
+    - orange juice concentrate
+    lexical_variants: []
+  grape_juice:
+    phrases:
+    - grape juice
+    lexical_variants: []
+  apple_juice:
+    phrases:
+    - apple juice
+    lexical_variants: []
+  orange_juice:
+    phrases:
+    - orange juice
+    lexical_variants: []
+  coconut_extract:
+    phrases:
+    - coconut extract
+    lexical_variants: []
+  vanilla:
+    phrases:
+    - vanilla
+    lexical_variants: []
+  coconut:
+    phrases:
+    - coconut
+    lexical_variants: []
+  avocado:
+    phrases:
+    - avocado
+    lexical_variants: []
+  mushroom:
+    phrases:
+    - mushroom
+    lexical_variants: []
+  seaweed:
+    phrases:
+    - seaweed
+    - nori
+    - kelp
+    lexical_variants: []
+  pumpkin:
+    phrases:
+    - pumpkin
+    lexical_variants: []
+  pumpkin_seed:
+    phrases:
+    - pumpkin seed
+    lexical_variants: []
+  cabbage:
+    phrases:
+    - cabbage
+    lexical_variants: []
+  cauliflower:
+    phrases:
+    - cauliflower
+    lexical_variants: []
+  zucchini:
+    phrases:
+    - zucchini
+    lexical_variants: []
+  eggplant:
+    phrases:
+    - eggplant
+    lexical_variants: []
+  asparagus:
+    phrases:
+    - asparagus
+    lexical_variants: []
+  artichoke:
+    phrases:
+    - artichoke
+    lexical_variants: []
+  beet:
+    phrases:
+    - beet
+    - beets
+    lexical_variants: []
+  radish:
+    phrases:
+    - radish
+    lexical_variants: []
+  turnip:
+    phrases:
+    - turnip
+    lexical_variants: []
+  parsnip:
+    phrases:
+    - parsnip
+    lexical_variants: []
+  leek:
+    phrases:
+    - leek
+    lexical_variants: []
+  scallion:
+    phrases:
+    - scallion
+    - green onion
+    lexical_variants: []
+  cilantro:
+    phrases:
+    - cilantro
+    - coriander
+    lexical_variants: []
+  parsley:
+    phrases:
+    - parsley
+    lexical_variants: []
+  dill:
+    phrases:
+    - dill
+    lexical_variants: []
+  mint:
+    phrases:
+    - mint
+    - peppermint
+    lexical_variants: []
+  rosemary:
+    phrases:
+    - rosemary
+    lexical_variants: []
+  sage:
+    phrases:
+    - sage
+    lexical_variants: []
+  bay_leaf:
+    phrases:
+    - bay leaf
+    lexical_variants: []
+  mustard_seed:
+    phrases:
+    - mustard seed
+    lexical_variants: []

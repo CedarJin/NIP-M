@@ -1,0 +1,13 @@
+{
+  "trace_id": "trace-parser-001",
+  "reviewed_object": {
+    "case_id": "case_009_mixed_delimiter",
+    "node_id": "ing_002",
+    "corrected_span": {"start": 28, "end": 42},
+    "corrected_text": "WHOLE WHEAT FLOUR"
+  },
+  "decision": "accept_correction",
+  "rationale": "Delimiter split merged two tokens; corrected span restores parent ingredient boundary.",
+  "evidence_scope": "parser_correction",
+  "reviewer": "expert.parser@nip-m.local"
+}

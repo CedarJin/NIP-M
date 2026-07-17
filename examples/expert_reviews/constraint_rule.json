@@ -1,0 +1,13 @@
+{
+  "trace_id": "trace-constraint-001",
+  "reviewed_object": {
+    "rule_id": "US_FDA_ROUNDING_ENERGY",
+    "nutrient": "energy_kcal",
+    "declared_value": 45,
+    "accepted_interval": {"lower": 40, "upper": 50}
+  },
+  "decision": "accept_interval",
+  "rationale": "Declared 45 kcal falls within FDA rounding band for the serving size.",
+  "evidence_scope": "constraint_rule",
+  "reviewer": "expert.rules@nip-m.local"
+}

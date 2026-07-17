@@ -1,0 +1,36 @@
+{
+  "case_id": "case_011",
+  "stratum": "nested_composite",
+  "raw_text": "INGREDIENTS: RICE, SOY SAUCE (WATER, SOYBEANS, WHEAT, SALT).",
+  "declared_panel": [
+    {
+      "value": 100,
+      "unit": "kcal",
+      "basis": "per_serving"
+    }
+  ],
+  "serving_size": "1 serving",
+  "category": "sauce",
+  "expected_features": {
+    "node_count": 6,
+    "node_texts": [
+      "RICE",
+      "SOY SAUCE",
+      "WATER",
+      "SOYBEANS",
+      "WHEAT",
+      "SALT"
+    ],
+    "parent_child_edges": [
+      {
+        "parent": "SOY SAUCE",
+        "children": [
+          "WATER",
+          "SOYBEANS",
+          "WHEAT",
+          "SALT"
+        ]
+      }
+    ]
+  }
+}

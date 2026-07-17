@@ -1,0 +1,16 @@
+{
+  "case_id": "case_004_two_percent_group",
+  "stratum": "low_amount_declaration",
+  "raw_text": "INGREDIENTS: OATS, WATER. CONTAINS 2% OR LESS OF: SALT, CALCIUM CARBONATE.",
+  "declared_panel": [
+    {"value": 100, "unit": "kcal", "basis": "per_serving"}
+  ],
+  "serving_size": "1 cup (240mL)",
+  "category": "beverage",
+  "expected_features": {
+    "node_count": 4,
+    "group_count": 1,
+    "group_kinds": ["two_percent_or_less"],
+    "two_percent_nodes": ["SALT", "CALCIUM CARBONATE"]
+  }
+}

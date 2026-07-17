@@ -1,0 +1,64 @@
+{
+  "layers": {
+    "mapping": {
+      "t8_abstain_rate": 0.0,
+      "top1_bridge_rate": 1.0,
+      "top3_bridge_rate": 1.0
+    },
+    "parser": {
+      "cases": 30,
+      "exact_tree_match_rate": 0.9,
+      "iaa_proxy_note": "Single-annotator rule parser on reference cases; dual-annotation \u03ba to be measured when statistical benchmark starts.",
+      "mean_edge_f1": 1.0,
+      "mean_span_f1": null
+    },
+    "semantic": {
+      "bridge_intents_evaluated": 42,
+      "recall_at_20": 1.0
+    },
+    "solver": {
+      "attempted_cases": 10,
+      "expert_review_rate": 0.2,
+      "feasible_rate": 0.8
+    }
+  },
+  "pilot_case_count": 30,
+  "recommendation": "Proceed with layered annotation on statistical benchmark; keep reference regression separate from performance estimation.",
+  "sample_case_ids": [
+    "case_001_flat_bread",
+    "case_002_nested_cookie",
+    "case_003_deep_nesting",
+    "case_004_two_percent_group",
+    "case_005_vitamins_minerals"
+  ],
+  "target_statistical_benchmark_size": 400,
+  "timing_estimate_minutes_per_product": 4.5,
+  "validation_partition_rates": {
+    "B3": {
+      "abstain_rate": 0.0,
+      "avg_combinations_tested": 0.8,
+      "expert_review_rate": 0.2,
+      "feasible_rate": 0.8
+    },
+    "baselines": {
+      "B0_top1": 1.0,
+      "B1_top1": 1.0,
+      "B2_top1": 1.0
+    },
+    "mapper": {
+      "recall_at_20": 1.0,
+      "t8_abstain_rate": 0.0,
+      "top1_bridge_rate": 1.0,
+      "top3_bridge_rate": 1.0
+    },
+    "parser": {
+      "exact_tree_match_rate": 0.9,
+      "mean_edge_f1": 1.0,
+      "mean_span_f1": null,
+      "node_count_match_rate": 1.0,
+      "node_text_match_rate": 0.9,
+      "tree_valid_rate": 1.0
+    }
+  },
+  "version": "0.6.0"
+}

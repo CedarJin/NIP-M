@@ -1,0 +1,17 @@
+{
+  "case_id": "case_005_vitamins_minerals",
+  "stratum": "fortificant",
+  "raw_text": "INGREDIENTS: WATER, SUGAR. VITAMINS AND MINERALS: VITAMIN D, CALCIUM CARBONATE.",
+  "declared_panel": [
+    {"value": 45, "unit": "kcal", "basis": "per_serving"},
+    {"value": 2.5, "unit": "mcg", "basis": "per_serving"}
+  ],
+  "serving_size": "8 fl oz (240mL)",
+  "category": "beverage",
+  "expected_features": {
+    "node_count": 4,
+    "group_count": 1,
+    "group_kinds": ["vitamins_and_minerals"],
+    "vitamin_mineral_nodes": ["VITAMIN D", "CALCIUM CARBONATE"]
+  }
+}

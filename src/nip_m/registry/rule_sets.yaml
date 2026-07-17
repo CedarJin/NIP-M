@@ -1,0 +1,178 @@
+registry:
+  version: "0.6.0"
+  rule_set: US_FDA_RULESET
+  entries:
+    - id: US_FDA_LOWAMOUNT_DECLARATION_V1
+      jurisdiction: US
+      authority: FDA
+      citation: "21 CFR 101.4"
+      source_text_excerpt_reference: "CONTAINS x% OR LESS OF"
+      effective_date: "2024-01-01"
+      applicability: "Grouped minor ingredients declared with a percentage or less phrase."
+      parameters:
+        max_group_fraction: 0.02
+      mathematical_interpretation: "Each member of the group has individual mass fraction <= x%, where x is the declared threshold."
+      reviewed_by: null
+      review_date: null
+      notes: "Pending validation."
+
+    - id: US_FDA_INGREDIENT_PERCENT_DECLARATION_V1
+      jurisdiction: US
+      authority: FDA
+      citation: "21 CFR 101.4"
+      source_text_excerpt_reference: "Explicit percentage declarations in ingredient lists."
+      effective_date: "2024-01-01"
+      applicability: "Individual ingredient with explicit percentage claim."
+      parameters:
+        relation: "eq"
+      mathematical_interpretation: "Ingredient mass fraction equals displayed percentage with label rounding and regulatory tolerance applied separately."
+      reviewed_by: null
+      review_date: null
+      notes: "Pending validation."
+
+    - id: US_FDA_ROUNDING_ENERGY_V1
+      jurisdiction: US
+      authority: FDA
+      citation: "21 CFR 101.9(c)(1)"
+      source_text_excerpt_reference: "Calories"
+      effective_date: "2024-01-01"
+      applicability: "Energy declarations on Nutrition Facts panels."
+      parameters:
+        zero_threshold: 5
+        rounding_interval: 10
+      mathematical_interpretation: "<5 kcal may be declared 0; 5-50 kcal rounds to nearest 5 kcal; >50 kcal rounds to nearest 10 kcal."
+      reviewed_by: null
+      review_date: null
+      notes: "Pending validation."
+
+    - id: US_FDA_ROUNDING_FAT_V1
+      jurisdiction: US
+      authority: FDA
+      citation: "21 CFR 101.9(c)(2)"
+      source_text_excerpt_reference: "Total fat"
+      effective_date: "2024-01-01"
+      applicability: "Total fat declarations."
+      parameters:
+        zero_threshold: 0.5
+        rounding_interval: 0.5
+      mathematical_interpretation: "<0.5 g may be declared 0; otherwise round to nearest 0.5 g."
+      reviewed_by: null
+      review_date: null
+      notes: "Pending validation."
+
+    - id: US_FDA_ROUNDING_SODIUM_V1
+      jurisdiction: US
+      authority: FDA
+      citation: "21 CFR 101.9(c)(4)"
+      source_text_excerpt_reference: "Sodium"
+      effective_date: "2024-01-01"
+      applicability: "Sodium declarations."
+      parameters:
+        zero_threshold: 5
+        rounding_interval_low: 5
+        rounding_interval_high: 10
+        breakpoint: 140
+      mathematical_interpretation: "<5 mg may be declared 0; 5-140 mg rounds to nearest 5 mg; >140 mg rounds to nearest 10 mg."
+      reviewed_by: null
+      review_date: null
+      notes: "Pending validation."
+
+    - id: US_FDA_ROUNDING_CARB_PROTEIN_V1
+      jurisdiction: US
+      authority: FDA
+      citation: "21 CFR 101.9(c)(3), (7)"
+      source_text_excerpt_reference: "Total carbohydrate, protein"
+      effective_date: "2024-01-01"
+      applicability: "Carbohydrate and protein declarations."
+      parameters:
+        zero_threshold: 0.5
+        rounding_interval: 1.0
+      mathematical_interpretation: "<0.5 g may be declared 0; otherwise round to nearest 1 g."
+      reviewed_by: null
+      review_date: null
+      notes: "Pending validation."
+
+    - id: US_FDA_ROUNDING_SUGARS_V1
+      jurisdiction: US
+      authority: FDA
+      citation: "21 CFR 101.9(c)(6)(ii)"
+      source_text_excerpt_reference: "Total sugars, added sugars"
+      effective_date: "2024-01-01"
+      applicability: "Sugars declarations."
+      parameters:
+        zero_threshold: 0.5
+        rounding_interval: 1.0
+      mathematical_interpretation: "<0.5 g may be declared 0; otherwise round to nearest 1 g."
+      reviewed_by: null
+      review_date: null
+      notes: "Pending validation."
+
+    - id: US_FDA_TOLERANCE_CLASS_I_V1
+      jurisdiction: US
+      authority: FDA
+      citation: "FDA Compliance Policy Guide 510.400"
+      source_text_excerpt_reference: "Class I nutrients"
+      effective_date: "2024-01-01"
+      applicability: "Vitamins, minerals, protein, dietary fiber, potassium added to fortified foods."
+      parameters:
+        direction: "at_least"
+        margin: 0.20
+      mathematical_interpretation: "Analyzed value >= 80% of declared value for added/fortified nutrients."
+      reviewed_by: null
+      review_date: null
+      notes: "Pending validation."
+
+    - id: US_FDA_TOLERANCE_CLASS_II_V1
+      jurisdiction: US
+      authority: FDA
+      citation: "FDA Compliance Policy Guide 510.400"
+      source_text_excerpt_reference: "Class II nutrients"
+      effective_date: "2024-01-01"
+      applicability: "Calories, sugars, total fat, saturated fat, cholesterol, sodium."
+      parameters:
+        direction: "at_most"
+        margin: 0.20
+      mathematical_interpretation: "Analyzed value <= 120% of declared value for Class II nutrients."
+      reviewed_by: null
+      review_date: null
+      notes: "Pending validation."
+
+    - id: US_FDA_RACC_SERVING_V1
+      jurisdiction: US
+      authority: FDA
+      citation: "21 CFR 101.12"
+      source_text_excerpt_reference: "Reference Amounts Customarily Consumed"
+      effective_date: "2024-01-01"
+      applicability: "Serving size basis by product category."
+      parameters:
+        basis: "RACC"
+      mathematical_interpretation: "Label serving size is expressed relative to the RACC for the category."
+      reviewed_by: null
+      review_date: null
+      notes: "Pending validation."
+
+    - id: US_DENSITY_TABLE_V1
+      jurisdiction: US
+      authority: NIP-M
+      citation: "Internal category density table"
+      source_text_excerpt_reference: "Density values by food category"
+      effective_date: "2024-01-01"
+      applicability: "T1 mass/volume conversion when only volume serving size is declared."
+      parameters:
+        default_confidence: "category_prior"
+        densities_g_per_mL:
+          default: 1.0
+          water: 1.0
+          milk: 1.03
+          juice: 1.05
+          oil: 0.92
+          syrup: 1.35
+          beverage: 1.02
+          bread: 0.35
+          cookie: 0.55
+          cracker: 0.4
+          mix: 0.6
+      mathematical_interpretation: "mass_g = volume_mL * density_g_per_mL; confidence recorded per category."
+      reviewed_by: null
+      review_date: null
+      notes: "Pending validation."

@@ -1,0 +1,47 @@
+registry:
+  version: "0.6.0"
+  schemas:
+    - name: ProductContext
+      schema_version: "ProductContext@0.6"
+      pydantic_path: "nip_m.models.product_context:ProductContext"
+      json_schema_file: "schemas/ProductContext@0.6.0.schema.json"
+
+    - name: IngredientTree
+      schema_version: "IngredientTree@0.6"
+      pydantic_path: "nip_m.models.ingredient_tree:IngredientTree"
+      json_schema_file: "schemas/IngredientTree@0.6.0.schema.json"
+
+    - name: IngredientIntent
+      schema_version: "IngredientIntent@0.6"
+      pydantic_path: "nip_m.models.ingredient_intent:IngredientIntent"
+      json_schema_file: "schemas/IngredientIntent@0.6.0.schema.json"
+
+    - name: FoodCandidateSet
+      schema_version: "FoodCandidateSet@0.6"
+      pydantic_path: "nip_m.models.food_candidate_set:FoodCandidateSet"
+      json_schema_file: "schemas/FoodCandidateSet@0.6.0.schema.json"
+
+    - name: MappedIngredientGraph
+      schema_version: "MappedIngredientGraph@0.6"
+      pydantic_path: "nip_m.models.mapped_ingredient_graph:MappedIngredientGraph"
+      json_schema_file: "schemas/MappedIngredientGraph@0.6.0.schema.json"
+
+    - name: ToolResult
+      schema_version: "ToolResult@0.6"
+      pydantic_path: "nip_m.models.tool_result:ToolResult"
+      json_schema_file: "schemas/ToolResult@0.6.0.schema.json"
+
+    - name: ProductContextInput
+      schema_version: "ProductContextInput@0.6"
+      pydantic_path: "nip_m.tools.normalize_product_context.contract:Input"
+      json_schema_file: null
+
+    - name: ExpertReviewInput
+      schema_version: "ExpertReviewInput@0.6"
+      pydantic_path: "nip_m.tools.record_expert_review.contract:Input"
+      json_schema_file: null
+
+    - name: ExpertReviewRecord
+      schema_version: "ExpertReviewRecord@0.6"
+      pydantic_path: "nip_m.tools.record_expert_review.contract:Output"
+      json_schema_file: null

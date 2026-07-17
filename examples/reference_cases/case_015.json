@@ -1,0 +1,23 @@
+{
+  "case_id": "case_015",
+  "stratum": "flat_label",
+  "raw_text": "INGREDIENTS: TOMATO PASTE, WATER, ONION, GARLIC.",
+  "declared_panel": [
+    {
+      "value": 100,
+      "unit": "kcal",
+      "basis": "per_serving"
+    }
+  ],
+  "serving_size": "1 serving",
+  "category": "sauce",
+  "expected_features": {
+    "node_count": 4,
+    "node_texts": [
+      "TOMATO PASTE",
+      "WATER",
+      "ONION",
+      "GARLIC"
+    ]
+  }
+}

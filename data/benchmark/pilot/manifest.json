@@ -1,0 +1,18 @@
+{
+  "version": "0.6.0",
+  "status": "pilot_structured",
+  "target_size": 400,
+  "current_size": 0,
+  "layers": [
+    "parser",
+    "semantic",
+    "mapping",
+    "solver"
+  ],
+  "partitions": {
+    "development": "dictionary_rules_bridge_and_prompt_development",
+    "validation": "weights_thresholds_routing_and_calibration",
+    "blind_test": "final_B0_B3_reporting"
+  },
+  "reference_regression_note": "The 30 cases under examples/reference_cases/ are for CI regression only and must not be used as a statistical performance estimate."
+}

@@ -1,0 +1,25 @@
+version: "0.6.0"
+weight_provenance: manual_prior
+profile: B3
+
+budget:
+  max_iterations: 3
+  max_combinations: 100
+  max_nodes_remapped_per_iteration: 2
+  history_window: 3
+  convergence_delta: 0.001
+
+lazy_expansion:
+  enabled: true
+  w_solver: 0.35
+  expand_on_status:
+    - infeasible
+    - high_slack
+
+tolerance_budget:
+  default_limit: 1.0
+  high_slack_threshold: 0.60
+
+model_slack:
+  default_upper: 0.05
+  mass_balance_upper: 0.05

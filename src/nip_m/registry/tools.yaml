@@ -1,0 +1,123 @@
+registry:
+  version: "0.6.0"
+  tools:
+    - name: normalize_product_context
+      display_name: T1 normalize_product_context
+      input_schema: ProductContextInput
+      output_schema: ProductContext
+      side_effects: false
+      budget:
+        max_latency_ms: 100
+        max_cost_usd: 0.0
+      impl_version: "0.6.0"
+      status: active
+
+    - name: parse_ingredient_label
+      display_name: T2 parse_ingredient_label
+      input_schema: ProductContext
+      output_schema: IngredientTree
+      side_effects: false
+      budget:
+        max_latency_ms: 200
+        max_cost_usd: 0.0
+      impl_version: "0.6.0"
+      status: active
+
+    - name: validate_ingredient_tree
+      display_name: T3 validate_ingredient_tree
+      input_schema: IngredientTree
+      output_schema: ToolResult
+      side_effects: false
+      budget:
+        max_latency_ms: 100
+        max_cost_usd: 0.0
+      impl_version: "0.6.0"
+      status: active
+
+    - name: interpret_ingredient
+      display_name: T4 interpret_ingredient
+      input_schema: IngredientTree
+      output_schema: IngredientIntent
+      side_effects: false
+      budget:
+        max_latency_ms: 150
+        max_cost_usd: 0.0
+      impl_version: "0.6.0"
+      status: active
+
+    - name: search_food_database
+      display_name: T5 search_food_database
+      input_schema: IngredientIntent
+      output_schema: FoodCandidateSet
+      side_effects: false
+      budget:
+        max_latency_ms: 500
+        max_cost_usd: 0.0
+      impl_version: "0.6.0"
+      status: active
+
+    - name: validate_food_record
+      display_name: T6 validate_food_record
+      input_schema: FoodCandidateSet
+      output_schema: FoodCandidateSet
+      side_effects: false
+      budget:
+        max_latency_ms: 100
+        max_cost_usd: 0.0
+      impl_version: "0.6.0"
+      status: active
+
+    - name: classify_ingredient_role
+      display_name: T7 classify_ingredient_role
+      input_schema: IngredientIntent
+      output_schema: ToolResult
+      side_effects: false
+      budget:
+        max_latency_ms: 100
+        max_cost_usd: 0.0
+      impl_version: "0.6.0"
+      status: active
+
+    - name: select_nutrient_proxy
+      display_name: T8 select_nutrient_proxy
+      input_schema: FoodCandidateSet
+      output_schema: ToolResult
+      side_effects: false
+      budget:
+        max_latency_ms: 200
+        max_cost_usd: 0.0
+      impl_version: "0.6.0"
+      status: active
+
+    - name: resolve_label_constraints
+      display_name: T9 resolve_label_constraints
+      input_schema: ProductContext
+      output_schema: ToolResult
+      side_effects: false
+      budget:
+        max_latency_ms: 150
+        max_cost_usd: 0.0
+      impl_version: "0.6.0"
+      status: active
+
+    - name: evaluate_mapping_with_solver
+      display_name: T10 evaluate_mapping_with_solver
+      input_schema: MappedIngredientGraph
+      output_schema: ToolResult
+      side_effects: false
+      budget:
+        max_latency_ms: 2000
+        max_cost_usd: 0.0
+      impl_version: "0.6.0"
+      status: active
+
+    - name: record_expert_review
+      display_name: T11 record_expert_review
+      input_schema: ExpertReviewInput
+      output_schema: ExpertReviewRecord
+      side_effects: true
+      budget:
+        max_latency_ms: 500
+        max_cost_usd: 0.0
+      impl_version: "0.6.0"
+      status: active

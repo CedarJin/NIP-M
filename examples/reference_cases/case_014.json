@@ -1,0 +1,32 @@
+{
+  "case_id": "case_014",
+  "stratum": "low_amount_declaration",
+  "raw_text": "INGREDIENTS: CORN SYRUP, HIGH FRUCTOSE CORN SYRUP, WATER. CONTAINS 1% OR LESS OF: CITRIC ACID, SODIUM BENZOATE.",
+  "declared_panel": [
+    {
+      "value": 100,
+      "unit": "kcal",
+      "basis": "per_serving"
+    }
+  ],
+  "serving_size": "1 serving",
+  "category": "syrup",
+  "expected_features": {
+    "node_count": 5,
+    "node_texts": [
+      "CORN SYRUP",
+      "HIGH FRUCTOSE CORN SYRUP",
+      "WATER",
+      "CITRIC ACID",
+      "SODIUM BENZOATE"
+    ],
+    "group_count": 1,
+    "group_kinds": [
+      "two_percent_or_less"
+    ],
+    "nodes_with_percentage": [
+      "CITRIC ACID",
+      "SODIUM BENZOATE"
+    ]
+  }
+}

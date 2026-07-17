@@ -1,0 +1,17 @@
+version: "0.6.0"
+weight_provenance: manual_prior
+
+weights:
+  name: 0.35
+  taxonomy: 0.25
+  state: 0.20
+  nutrient_prior: 0.10
+  record_quality: 0.10
+
+taxonomy_compatibility:
+  exact: 1.0
+  compatible: 0.7
+  related: 0.3
+  incompatible: 0.0
+
+abstain_threshold: 0.45

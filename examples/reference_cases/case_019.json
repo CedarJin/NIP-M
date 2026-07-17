@@ -1,0 +1,21 @@
+{
+  "case_id": "case_019",
+  "stratum": "flat_label",
+  "raw_text": "INGREDIENTS: PEANUTS, SEA SALT.",
+  "declared_panel": [
+    {
+      "value": 100,
+      "unit": "kcal",
+      "basis": "per_serving"
+    }
+  ],
+  "serving_size": "1 serving",
+  "category": "nut_butter",
+  "expected_features": {
+    "node_count": 2,
+    "node_texts": [
+      "PEANUTS",
+      "SEA SALT"
+    ]
+  }
+}
