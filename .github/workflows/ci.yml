@@ -22,8 +22,8 @@ jobs:
         with:
           python-version-file: ".python-version"
 
-      - name: Install sibling solver
-        run: uv pip install -e "../NuSol-T"
+      - name: Checkout sibling solver
+        run: git clone --depth 1 https://github.com/CedarJin/NuSol-T.git ../NuSol-T
 
       - name: Sync dependencies
         run: uv sync --dev
