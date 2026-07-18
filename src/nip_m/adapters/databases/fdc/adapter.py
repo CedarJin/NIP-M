@@ -54,7 +54,7 @@ class FdcAdapter:
     @property
     def conn(self) -> duckdb.DuckDBPyConnection:
         if self._conn is None:
-            self._conn = duckdb.connect()
+            conn = duckdb.connect()
             parts: list[str] = []
             for release in RELEASES:
                 path = self.snapshot_dir / release["parquet"]
@@ -67,13 +67,13 @@ class FdcAdapter:
                     )
                 )
             if not parts:
+                conn.close()
                 raise FileNotFoundError(
                     f"No FDC parquet snapshots found under {self.snapshot_dir}. "
                     "Run scripts/download_snapshots.py first."
                 )
-            self._conn.execute(
-                "CREATE OR REPLACE VIEW fdc_foods AS " + " UNION ALL BY NAME ".join(parts)
-            )
+            conn.execute("CREATE OR REPLACE VIEW fdc_foods AS " + " UNION ALL BY NAME ".join(parts))
+            self._conn = conn
         return self._conn
 
     def list_releases(self) -> list[dict[str, Any]]:

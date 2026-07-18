@@ -28,5 +28,8 @@ jobs:
       - name: Sync dependencies
         run: uv sync --dev
 
+      - name: Create CI data snapshots
+        run: uv run python scripts/create_ci_snapshots.py --force
+
       - name: Lint and test
         run: bash scripts/run_ci.sh
