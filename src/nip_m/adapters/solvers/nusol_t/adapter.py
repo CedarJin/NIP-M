@@ -24,6 +24,18 @@ _FDC_TO_NUSOL = {
     "2047": "energy_kcal",
     "2048": "energy_kcal",
 }
+_NUTRIENT_ALIASES = {
+    "calorie": "energy_kcal",
+    "calories": "energy_kcal",
+    "energy": "energy_kcal",
+    "protein": "protein_g",
+    "total fat": "fat_g",
+    "fat": "fat_g",
+    "total carbohydrate": "carbohydrate_g",
+    "carbohydrate": "carbohydrate_g",
+    "carb": "carbohydrate_g",
+    "carbs": "carbohydrate_g",
+}
 
 
 def _to_nusol_id(text: str) -> str:
@@ -51,6 +63,16 @@ def _node_map(graph: MappedIngredientGraph) -> dict[str, str]:
             continue
         mapping[_to_nusol_id(sel.candidate.description)] = sel.node_id
     return mapping
+
+
+def _declared_value_nutrient(dv: Any) -> str | None:
+    phrase = str(getattr(dv, "source_phrase", "") or "").lower()
+    for alias, nutrient_id in _NUTRIENT_ALIASES.items():
+        if alias in phrase:
+            return nutrient_id
+    if str(dv.unit) == UnitEnum.KCAL.value:
+        return "energy_kcal"
+    return None
 
 
 def _observations_from_constraints(graph: MappedIngredientGraph) -> list[dict[str, Any]]:
@@ -113,13 +135,13 @@ def _observations_from_constraints(graph: MappedIngredientGraph) -> list[dict[st
             UnitEnum.MCG.value,
         ):
             continue
-        nutrient_id = "energy_kcal" if unit_str == UnitEnum.KCAL.value else "protein_g"
-        if unit_str == UnitEnum.MCG.value:
-            nutrient_id = "vitamin_d_mcg"
+        declared_nutrient_id = _declared_value_nutrient(dv)
+        if declared_nutrient_id is None or declared_nutrient_id not in _NUTRIENTS:
+            continue
         margin = float(dv.value) * 0.2
         observations.append(
             {
-                "nutrient": nutrient_id,
+                "nutrient": declared_nutrient_id,
                 "interval": [float(dv.value) - margin, float(dv.value) + margin],
                 "unit": unit_str if unit_str != UnitEnum.KCAL.value else "kcal",
             }

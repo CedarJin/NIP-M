@@ -111,6 +111,7 @@ def _parse_serving_tokens(text: str) -> tuple[float | None, str | None, float | 
 def _resolve_serving(
     serving_text: str,
     category: str | None,
+    servings_per_container: float | None,
 ) -> ServingSpec:
     """Resolve serving mass and volume from text using registry density table."""
     density_table = _load_density_table()
@@ -135,6 +136,7 @@ def _resolve_serving(
         serving_size_text=serving_text,
         declared_mass_g=declared_mass_g,
         declared_volume_ml=declared_volume_ml,
+        servings_per_container=servings_per_container,
         mass_resolution=mass_resolution,
         density_source=density_source,
     )
@@ -142,7 +144,11 @@ def _resolve_serving(
 
 def run(input: Input, ctx: ToolContext) -> ToolResult:
     try:
-        serving = _resolve_serving(input.serving_size_text, input.category)
+        serving = _resolve_serving(
+            input.serving_size_text,
+            input.category,
+            input.servings_per_container,
+        )
         product = ProductContext(
             product_name=input.product_name,
             brand=input.brand,

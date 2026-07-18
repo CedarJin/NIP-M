@@ -21,17 +21,18 @@ def score_components(
     state: float,
     nutrient_prior: float,
     record_quality: float,
+    weights: dict[str, float] | None = None,
 ) -> tuple[float, dict[str, float]]:
-    weights = load_mapping_weights().get("weights", {})
+    effective_weights = weights or load_mapping_weights().get("weights", {})
     features = enabled_features(profile)
     components = {
         "name": name if "name" in features else 0.0,
         "taxonomy": taxonomy if "taxonomy" in features else 0.0,
         "state": state if "state" in features else 0.0,
         "nutrient_prior": nutrient_prior if "nutrient_prior" in features else 0.0,
-        "record_quality": record_quality,
+        "record_quality": record_quality if "record_quality" in features else 0.0,
     }
-    total = sum(weights.get(key, 0.0) * value for key, value in components.items())
+    total = sum(effective_weights.get(key, 0.0) * value for key, value in components.items())
     return total, components
 
 

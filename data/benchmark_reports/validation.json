@@ -1,0 +1,82 @@
+{
+  "baselines": {
+    "b0_top1": 42,
+    "b1_top1": 42,
+    "b2_top1": 42,
+    "evaluated": 42
+  },
+  "case_ids": [
+    "case_002_nested_cookie",
+    "case_008_allergen_cert",
+    "case_009_mixed_delimiter",
+    "case_011",
+    "case_012",
+    "case_013",
+    "case_018",
+    "case_019",
+    "case_022",
+    "case_027"
+  ],
+  "mapper": {
+    "intents_evaluated": 42,
+    "recall_at_20": 42,
+    "t8_abstain": 0,
+    "t8_evaluated": 42,
+    "top1_bridge_match": 42,
+    "top3_bridge_match": 42
+  },
+  "notes": [],
+  "parser": {
+    "cases": 10,
+    "edge_f1_count": 3,
+    "edge_f1_total": 3.0,
+    "exact_tree_match": 9,
+    "node_count_match": 10,
+    "node_text_match": 9,
+    "span_f1_count": 0,
+    "span_f1_total": 0.0,
+    "tree_valid": 10
+  },
+  "partition": "validation",
+  "profiles": [
+    "B0",
+    "B1",
+    "B2",
+    "B3"
+  ],
+  "rates": {
+    "B3": {
+      "abstain_rate": 0.0,
+      "avg_combinations_tested": 0.8,
+      "expert_review_rate": 0.2,
+      "feasible_rate": 0.8
+    },
+    "baselines": {
+      "B0_top1": 1.0,
+      "B1_top1": 1.0,
+      "B2_top1": 1.0
+    },
+    "mapper": {
+      "recall_at_20": 1.0,
+      "t8_abstain_rate": 0.0,
+      "top1_bridge_rate": 1.0,
+      "top3_bridge_rate": 1.0
+    },
+    "parser": {
+      "exact_tree_match_rate": 0.9,
+      "mean_edge_f1": 1.0,
+      "mean_span_f1": null,
+      "node_count_match_rate": 1.0,
+      "node_text_match_rate": 0.9,
+      "tree_valid_rate": 1.0
+    }
+  },
+  "solver": {
+    "abstain": 0,
+    "attempted": 10,
+    "combinations_total": 8,
+    "expert_recommended": 2,
+    "feasible": 8,
+    "infeasible": 2
+  }
+}

@@ -56,8 +56,76 @@ def test_mapper_pipeline_selects_bridge_proxy(tool_context: ToolContext) -> None
 
 
 def test_baseline_configs_frozen() -> None:
-    from nip_m.evaluation.baselines import baseline_metadata, enabled_features
+    from nip_m.evaluation.baselines import baseline_metadata, enabled_features, score_components
 
     meta = baseline_metadata()
     assert "B0" in meta["baselines"]
     assert enabled_features("B1") >= {"name", "taxonomy"}
+    total, components = score_components(
+        profile="B0",
+        name=0.2,
+        taxonomy=1.0,
+        state=1.0,
+        nutrient_prior=1.0,
+        record_quality=1.0,
+        weights={
+            "name": 1.0,
+            "taxonomy": 1.0,
+            "state": 1.0,
+            "nutrient_prior": 1.0,
+            "record_quality": 1.0,
+        },
+    )
+    assert total == 0.2
+    assert components["record_quality"] == 0.0
+
+
+def test_select_nutrient_proxy_uses_input_weights(tool_context: ToolContext) -> None:
+    from nip_m.models.food_candidate_set import FoodCandidate, FoodCandidateSet
+
+    candidate_set = FoodCandidateSet(
+        node_id="ing_001",
+        candidates=[
+            FoodCandidate(
+                candidate_id="name_winner",
+                database="fdc",
+                record_id="1",
+                description="Name winner",
+                snapshot_hash="hash",
+                scores={
+                    "name": 1.0,
+                    "taxonomy": 0.7,
+                    "state": 0.0,
+                    "nutrient_prior": 0.0,
+                },
+            ),
+            FoodCandidate(
+                candidate_id="state_winner",
+                database="fdc",
+                record_id="2",
+                description="State winner",
+                snapshot_hash="hash",
+                scores={
+                    "name": 0.0,
+                    "taxonomy": 0.7,
+                    "state": 1.0,
+                    "nutrient_prior": 0.0,
+                },
+            ),
+        ],
+    )
+    result = t8_run(
+        T8Input(
+            candidate_set=candidate_set,
+            weights={
+                "name": 0.0,
+                "taxonomy": 0.0,
+                "state": 1.0,
+                "nutrient_prior": 0.0,
+                "record_quality": 0.0,
+            },
+        ),
+        tool_context,
+    )
+    assert result.is_ok
+    assert result.output["selected_candidate_id"] == "state_winner"

@@ -82,3 +82,9 @@ def test_declared_basis_per_serving(ctx: ToolContext) -> None:
     result = run(Input(serving_size_text="1 slice (38g)"), ctx)
     assert result.is_ok
     assert result.output["declared_basis"] == BasisEnum.PER_SERVING.value
+
+
+def test_servings_per_container_is_preserved(ctx: ToolContext) -> None:
+    result = run(Input(serving_size_text="1 slice (38g)", servings_per_container=12), ctx)
+    assert result.is_ok
+    assert result.output["serving"]["servings_per_container"] == 12

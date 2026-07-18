@@ -36,6 +36,7 @@ def _score_candidate(
         state=float(scores.get("state", 1.0)),
         nutrient_prior=float(scores.get("nutrient_prior", 0.0)),
         record_quality=1.0 if candidate.snapshot_hash else 0.0,
+        weights=weights,
     )
     compat = "incompatible" if taxonomy <= 0.0 else ("exact" if taxonomy >= 1.0 else "compatible")
     return total, compat

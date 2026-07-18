@@ -75,6 +75,30 @@ def test_build_solve_document_structure() -> None:
     assert "mass_balance" in {c["id"] for c in doc["constraints"]}
 
 
+def test_declared_gram_values_require_nutrient_source_phrase() -> None:
+    graph = MappedIngredientGraph(
+        product_context=ProductContext(
+            product_name="Macro Product",
+            declared_values=[
+                DeclaredValue(
+                    value=3.0,
+                    unit=UnitEnum.G,
+                    basis=BasisEnum.PER_SERVING,
+                    source_phrase="Total Fat 3g",
+                ),
+                DeclaredValue(
+                    value=5.0,
+                    unit=UnitEnum.G,
+                    basis=BasisEnum.PER_SERVING,
+                ),
+            ],
+        ),
+        selections=[],
+    )
+    doc = build_solve_document(graph)
+    assert [item["nutrient"] for item in doc["observations"]] == ["fat_g"]
+
+
 def test_evaluate_runs_solver() -> None:
     graph = _build_graph()
     result = evaluate(graph)

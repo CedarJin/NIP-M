@@ -53,7 +53,7 @@ review = store.get_review("rev_...")
 promotion = promote_review("rev_...", approved_by="lead@example.com")
 ```
 
-PostgreSQL schema: `evidence_store/schema.sql` (deployment target; runtime uses memory/sqlite).
+PostgreSQL schema: `evidence_store/schema.sql` is a deployment-target schema artifact; the current runtime implementation supports only `memory` and `sqlite` backends.
 
 ## Policies
 
