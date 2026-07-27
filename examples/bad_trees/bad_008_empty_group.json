@@ -1,0 +1,14 @@
+{
+  "case_id": "bad_008_empty_group",
+  "description": "Group grp_000 has an empty node_ids list.",
+  "schema_version": "IngredientTree@0.6",
+  "raw_text": "INGREDIENTS: A, B.",
+  "nodes": [
+    {"node_id": "ing_000", "text": "A", "span": {"start": 13, "end": 14}, "parent_id": null, "children_ids": [], "declaration_group": "main"},
+    {"node_id": "ing_001", "text": "B", "span": {"start": 16, "end": 17}, "parent_id": null, "children_ids": [], "declaration_group": "main"}
+  ],
+  "groups": [
+    {"group_id": "grp_000", "kind": "main", "span": {"start": 13, "end": 17}, "node_ids": []}
+  ],
+  "expected_error_contains": "has no member nodes"
+}

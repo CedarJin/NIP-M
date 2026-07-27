@@ -1,0 +1,13 @@
+{
+  "case_id": "bad_007_child_parent_mismatch",
+  "description": "A lists B as child (children_ids=['ing_001']) but B's parent_id is 'ing_002' (not 'ing_000'). Also 'ing_002' doesn't list B as a child.",
+  "schema_version": "IngredientTree@0.6",
+  "raw_text": "INGREDIENTS: A, B, C.",
+  "nodes": [
+    {"node_id": "ing_000", "text": "A", "span": {"start": 13, "end": 14}, "parent_id": null, "children_ids": ["ing_001"], "declaration_group": "main"},
+    {"node_id": "ing_001", "text": "B", "span": {"start": 16, "end": 17}, "parent_id": "ing_002", "children_ids": [], "declaration_group": "main"},
+    {"node_id": "ing_002", "text": "C", "span": {"start": 19, "end": 20}, "parent_id": null, "children_ids": [], "declaration_group": "main"}
+  ],
+  "groups": [],
+  "expected_error_contains": "Child parent mismatch"
+}

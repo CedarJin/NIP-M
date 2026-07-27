@@ -1,0 +1,12 @@
+{
+  "case_id": "bad_003_span_overlap",
+  "description": "node_000 (13..18) and node_001 (16..20) have overlapping character spans.",
+  "schema_version": "IngredientTree@0.6",
+  "raw_text": "INGREDIENTS: A, B.",
+  "nodes": [
+    {"node_id": "ing_000", "text": "A", "span": {"start": 13, "end": 18}, "parent_id": null, "children_ids": [], "declaration_group": "main"},
+    {"node_id": "ing_001", "text": "B", "span": {"start": 16, "end": 20}, "parent_id": null, "children_ids": [], "declaration_group": "main"}
+  ],
+  "groups": [],
+  "expected_error_contains": "Span overlap"
+}

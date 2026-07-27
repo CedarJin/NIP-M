@@ -1,0 +1,12 @@
+{
+  "case_id": "bad_010_child_missing",
+  "description": "node_000's children_ids references 'ing_999' which doesn't exist.",
+  "schema_version": "IngredientTree@0.6",
+  "raw_text": "INGREDIENTS: A, B.",
+  "nodes": [
+    {"node_id": "ing_000", "text": "A", "span": {"start": 13, "end": 14}, "parent_id": null, "children_ids": ["ing_999"], "declaration_group": "main"},
+    {"node_id": "ing_001", "text": "B", "span": {"start": 16, "end": 17}, "parent_id": null, "children_ids": [], "declaration_group": "main"}
+  ],
+  "groups": [],
+  "expected_error_contains": "Missing child"
+}

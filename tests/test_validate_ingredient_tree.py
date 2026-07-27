@@ -2,6 +2,9 @@
 
 from __future__ import annotations
 
+import json
+from pathlib import Path
+
 import pytest
 
 from nip_m.models.ingredient_tree import (
@@ -14,6 +17,8 @@ from nip_m.models.ingredient_tree import (
 from nip_m.models.shared import Interval, RelationEnum, ToolContext
 from nip_m.tools.parse_ingredient_label.baseline import parse_text
 from nip_m.tools.validate_ingredient_tree.contract import Input, run
+
+BAD_TREES_DIR = Path(__file__).resolve().parent.parent / "examples" / "bad_trees"
 
 
 def _node(
@@ -322,3 +327,36 @@ def test_compare_candidates_routes_low_agreement(tool_context: ToolContext) -> N
     assert result.output["valid"] is False
     assert result.output["recommendation"] == "route_to_expert_review"
     assert result.output["unresolved"]
+
+
+def _load_bad_trees() -> list[tuple[str, IngredientTree, str]]:
+    """Load all bad-tree JSON files from examples/bad_trees/."""
+    cases: list[tuple[str, IngredientTree, str]] = []
+    for path in sorted(BAD_TREES_DIR.glob("bad_*.json")):
+        data = json.loads(path.read_text(encoding="utf-8"))
+        expected = data.pop("expected_error_contains", "")
+        data.pop("case_id", None)
+        data.pop("description", None)
+        tree = IngredientTree.model_validate(data)
+        cases.append((path.name, tree, expected))
+    return cases
+
+
+@pytest.mark.parametrize(("filename", "tree", "expected_error"), _load_bad_trees())
+def test_json_bad_trees_are_rejected(
+    filename: str,
+    tree: IngredientTree,
+    expected_error: str,
+    tool_context: ToolContext,
+) -> None:
+    result = run(Input(tree=tree), tool_context)
+    assert result.status in {"partial", "error"}, (
+        f"{filename}: expected rejection, got status={result.status}"
+    )
+    assert result.output["valid"] is False, f"{filename}: should be invalid"
+    if expected_error:
+        messages = [i.get("message", "") for i in result.output["issues"]]
+        all_text = "; ".join(messages)
+        assert expected_error.lower() in all_text.lower(), (
+            f"{filename}: expected '{expected_error}' in issues, got: {all_text}"
+        )
